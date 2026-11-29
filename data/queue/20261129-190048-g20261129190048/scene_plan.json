@@ -1,0 +1,215 @@
+{
+ "design": "wh",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "保険料を年8万円より多く払っても、控除は増えません。",
+   "caption": "保険料を年8万円より多く払っても、控除は増えません。",
+   "key_message": "保険料を年8万円より多く払っても、控除は増えません",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "8万円"
+   ],
+   "transition": "cut",
+   "source": "(1)国税庁 タックスアンサーNo.1140 生命保険料控除。(2)2012年1月1日以降の新契約、所得税の場合。一般・介護医療・個人年金の各枠で、年間支払保険料8万円超は控除額一律4万円。減税額は所得税率10パーセントと仮定し4万円×10パーセント=4千円（復興特別所得税・住民税は含めない）。(3)控除上限4万円・8万円超で頭打ちは事実。4千円は税率10パーセントと仮定した計算例。最後の文は事実に基づく結論で、保険の要否自体は判断していない。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.922
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "新しい契約の生命保険料控除は、1つの枠で最大4万円。",
+   "caption": "新しい契約の生命保険料控除は、1つの枠で最大4万円。",
+   "key_message": "控除の上限",
+   "visual_type": "bars",
+   "visual_data": {
+    "title": "年8万円払った場合",
+    "rows": [
+     {
+      "label": "控除の上限",
+      "text": "4万円",
+      "value": 4,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [
+    "1つ",
+    "4万円"
+   ],
+   "transition": "cut",
+   "source": "(1)国税庁 タックスアンサーNo.1140 生命保険料控除。(2)2012年1月1日以降の新契約、所得税の場合。一般・介護医療・個人年金の各枠で、年間支払保険料8万円超は控除額一律4万円。減税額は所得税率10パーセントと仮定し4万円×10パーセント=4千円（復興特別所得税・住民税は含めない）。(3)控除上限4万円・8万円超で頭打ちは事実。4千円は税率10パーセントと仮定した計算例。最後の文は事実に基づく結論で、保険の要否自体は判断していない。",
+   "caveat": "",
+   "start": 3.922,
+   "duration": 4.551
+  },
+  {
+   "index": 2,
+   "role": "example",
+   "narration": "年8万円を超えると、いくら払っても4万円のままです。",
+   "caption": "年8万円を超えると、いくら払っても4万円のままです。",
+   "key_message": "支払う保険料",
+   "visual_type": "bars",
+   "visual_data": {
+    "title": "年8万円払った場合",
+    "rows": [
+     {
+      "label": "支払う保険料",
+      "text": "8万円",
+      "value": 8,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [
+    "8万円",
+    "4万円"
+   ],
+   "transition": "cut",
+   "source": "(1)国税庁 タックスアンサーNo.1140 生命保険料控除。(2)2012年1月1日以降の新契約、所得税の場合。一般・介護医療・個人年金の各枠で、年間支払保険料8万円超は控除額一律4万円。減税額は所得税率10パーセントと仮定し4万円×10パーセント=4千円（復興特別所得税・住民税は含めない）。(3)控除上限4万円・8万円超で頭打ちは事実。4千円は税率10パーセントと仮定した計算例。最後の文は事実に基づく結論で、保険の要否自体は判断していない。",
+   "caveat": "",
+   "start": 8.473,
+   "duration": 3.916
+  },
+  {
+   "index": 3,
+   "role": "example",
+   "narration": "所得税率10パーセントなら、税金が減るのは4千円です。",
+   "caption": "所得税率10パーセントなら、税金が減るのは4千円です。",
+   "key_message": "減る所得税",
+   "visual_type": "bars",
+   "visual_data": {
+    "title": "年8万円払った場合",
+    "rows": [
+     {
+      "label": "減る所得税",
+      "text": "4千円",
+      "value": 0.4,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [
+    "10パーセント",
+    "4千円"
+   ],
+   "transition": "cut",
+   "source": "(1)国税庁 タックスアンサーNo.1140 生命保険料控除。(2)2012年1月1日以降の新契約、所得税の場合。一般・介護医療・個人年金の各枠で、年間支払保険料8万円超は控除額一律4万円。減税額は所得税率10パーセントと仮定し4万円×10パーセント=4千円（復興特別所得税・住民税は含めない）。(3)控除上限4万円・8万円超で頭打ちは事実。4千円は税率10パーセントと仮定した計算例。最後の文は事実に基づく結論で、保険の要否自体は判断していない。",
+   "caveat": "",
+   "start": 12.389,
+   "duration": 4.043
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから節税目当てで、保険を年8万円より増やさなくていい。",
+   "caption": "だから節税目当てで、保険を年8万円より増やさなくていい。",
+   "key_message": "だから節税目当てで、保険を年8万円より増やさなくていい",
+   "visual_type": "number",
+   "visual_data": {
+    "hero": "8万円"
+   },
+   "emphasis": [
+    "8万円"
+   ],
+   "transition": "cut",
+   "source": "(1)国税庁 タックスアンサーNo.1140 生命保険料控除。(2)2012年1月1日以降の新契約、所得税の場合。一般・介護医療・個人年金の各枠で、年間支払保険料8万円超は控除額一律4万円。減税額は所得税率10パーセントと仮定し4万円×10パーセント=4千円（復興特別所得税・住民税は含めない）。(3)控除上限4万円・8万円超で頭打ちは事実。4千円は税率10パーセントと仮定した計算例。最後の文は事実に基づく結論で、保険の要否自体は判断していない。",
+   "caveat": "",
+   "start": 16.432,
+   "duration": 3.934
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "年末調整の前に保存を。フォローで、毎日お金の話。",
+   "caption": "年末調整の前に保存を。フォローで、毎日お金の話。",
+   "key_message": "年末調整の前に保存を。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "(1)国税庁 タックスアンサーNo.1140 生命保険料控除。(2)2012年1月1日以降の新契約、所得税の場合。一般・介護医療・個人年金の各枠で、年間支払保険料8万円超は控除額一律4万円。減税額は所得税率10パーセントと仮定し4万円×10パーセント=4千円（復興特別所得税・住民税は含めない）。(3)控除上限4万円・8万円超で頭打ちは事実。4千円は税率10パーセントと仮定した計算例。最後の文は事実に基づく結論で、保険の要否自体は判断していない。",
+   "caveat": "",
+   "start": 20.366,
+   "duration": 4.869
+  }
+ ],
+ "qa": {
+  "frames": [
+   "t=0.0s '保険料を年8万円より': marks in the top zone (162000 px)",
+   "t=0.0s '保険料を年8万円より': marks in the bottom zone (453600 px)",
+   "t=0.0s '保険料を年8万円より': marks in the right zone (142800 px)",
+   "t=0.0s '保険料を年8万円より': marks in the left zone (76800 px)",
+   "t=1.7s '多く払っても、': marks in the top zone (162000 px)",
+   "t=1.7s '多く払っても、': marks in the bottom zone (453600 px)",
+   "t=1.7s '多く払っても、': marks in the right zone (142800 px)",
+   "t=1.7s '多く払っても、': marks in the left zone (76800 px)",
+   "t=2.5s '控除は増えません。': marks in the top zone (162000 px)",
+   "t=2.5s '控除は増えません。': marks in the bottom zone (453600 px)",
+   "t=2.5s '控除は増えません。': marks in the right zone (142800 px)",
+   "t=2.5s '控除は増えません。': marks in the left zone (76800 px)",
+   "t=3.9s '新しい契約の': marks in the top zone (162000 px)",
+   "t=3.9s '新しい契約の': marks in the bottom zone (453600 px)",
+   "t=3.9s '新しい契約の': marks in the right zone (142800 px)",
+   "t=3.9s '新しい契約の': marks in the left zone (76800 px)",
+   "t=4.9s '生命保険料控除は、': marks in the top zone (162000 px)",
+   "t=4.9s '生命保険料控除は、': marks in the bottom zone (453600 px)",
+   "t=4.9s '生命保険料控除は、': marks in the right zone (142800 px)",
+   "t=4.9s '生命保険料控除は、': marks in the left zone (76800 px)",
+   "t=6.5s '1つの枠で最大4万円。': marks in the top zone (162000 px)",
+   "t=6.5s '1つの枠で最大4万円。': marks in the bottom zone (453600 px)",
+   "t=6.5s '1つの枠で最大4万円。': marks in the right zone (142800 px)",
+   "t=6.5s '1つの枠で最大4万円。': marks in the left zone (76800 px)",
+   "t=8.5s '年8万円を超えると、': marks in the top zone (162000 px)",
+   "t=8.5s '年8万円を超えると、': marks in the bottom zone (453600 px)",
+   "t=8.5s '年8万円を超えると、': marks in the right zone (142800 px)",
+   "t=8.5s '年8万円を超えると、': marks in the left zone (76800 px)",
+   "t=10.0s 'いくら払っても': marks in the top zone (162000 px)",
+   "t=10.0s 'いくら払っても': marks in the bottom zone (453600 px)",
+   "t=10.0s 'いくら払っても': marks in the right zone (142800 px)",
+   "t=10.0s 'いくら払っても': marks in the left zone (76800 px)",
+   "t=10.9s '4万円のままです。': marks in the top zone (162000 px)",
+   "t=10.9s '4万円のままです。': marks in the bottom zone (453600 px)",
+   "t=10.9s '4万円のままです。': marks in the right zone (142800 px)",
+   "t=10.9s '4万円のままです。': marks in the left zone (76800 px)",
+   "t=12.4s '所得税率10パーセントなら、': marks in the top zone (162000 px)",
+   "t=12.4s '所得税率10パーセントなら、': marks in the bottom zone (453600 px)",
+   "t=12.4s '所得税率10パーセントなら、': marks in the right zone (142800 px)",
+   "t=12.4s '所得税率10パーセントなら、': marks in the left zone (76800 px)",
+   "t=14.4s '税金が減るのは4千円です。': marks in the top zone (162000 px)",
+   "t=14.4s '税金が減るのは4千円です。': marks in the bottom zone (453600 px)",
+   "t=14.4s '税金が減るのは4千円です。': marks in the right zone (142800 px)",
+   "t=14.4s '税金が減るのは4千円です。': marks in the left zone (76800 px)",
+   "t=16.4s 'だから節税目当てで、': marks in the top zone (162000 px)",
+   "t=16.4s 'だから節税目当てで、': marks in the bottom zone (453600 px)",
+   "t=16.4s 'だから節税目当てで、': marks in the right zone (142800 px)",
+   "t=16.4s 'だから節税目当てで、': marks in the left zone (76800 px)",
+   "t=17.7s '保険を年8万円より': marks in the top zone (162000 px)",
+   "t=17.7s '保険を年8万円より': marks in the bottom zone (453600 px)",
+   "t=17.7s '保険を年8万円より': marks in the right zone (142800 px)",
+   "t=17.7s '保険を年8万円より': marks in the left zone (76800 px)",
+   "t=19.2s '増やさなくていい。': marks in the top zone (162000 px)",
+   "t=19.2s '増やさなくていい。': marks in the bottom zone (453600 px)",
+   "t=19.2s '増やさなくていい。': marks in the right zone (142800 px)",
+   "t=19.2s '増やさなくていい。': marks in the left zone (76800 px)",
+   "t=20.4s '年末調整の前に保存を。': marks in the top zone (162000 px)",
+   "t=20.4s '年末調整の前に保存を。': marks in the bottom zone (453600 px)",
+   "t=20.4s '年末調整の前に保存を。': marks in the right zone (142800 px)",
+   "t=20.4s '年末調整の前に保存を。': marks in the left zone (76800 px)",
+   "t=22.7s 'フォローで、': marks in the top zone (162000 px)",
+   "t=22.7s 'フォローで、': marks in the bottom zone (453600 px)",
+   "t=22.7s 'フォローで、': marks in the right zone (142800 px)",
+   "t=22.7s 'フォローで、': marks in the left zone (76800 px)",
+   "t=23.4s '毎日お金の話。': marks in the top zone (162000 px)",
+   "t=23.4s '毎日お金の話。': marks in the bottom zone (453600 px)",
+   "t=23.4s '毎日お金の話。': marks in the right zone (142800 px)",
+   "t=23.4s '毎日お金の話。': marks in the left zone (76800 px)"
+  ],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
