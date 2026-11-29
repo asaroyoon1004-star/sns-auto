@@ -1,0 +1,213 @@
+{
+ "design": "wh",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "貯金、給料口座に入れたままにしていませんか？",
+   "caption": "貯金、給料口座に入れたままにしていませんか？",
+   "key_message": "貯金、給料口座に入れたままにしていませんか",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "(1)根拠: J-FLEC（金融経済教育推進機構）知るぽるとの家計管理・貯蓄に関する解説（使うお金と貯めるお金を分ける考え方）。(2)計算条件: 毎月3万円を12か月移した場合の単純合計で36万円。利息は含めない。(3)事実: 3万円×12か月=36万円の計算。自動入金や振替に手数料がかかる場合があること（銀行により異なる）。考え方・提案: 同じ口座だと使えるお金に見えやすい、別口座へ移すとよいという点は家計管理上の一般的な助言。仮定: 毎月3万円という金額。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.086
+  },
+  {
+   "index": 1,
+   "role": "reveal",
+   "narration": "同じ口座だと、全部使えるお金に見えます。",
+   "caption": "同じ口座だと、全部使えるお金に見えます。",
+   "key_message": "給料口座は使う用",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "貯金は口座を分ける",
+    "rows": [
+     {
+      "label": "給料口座は使う用",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "(1)根拠: J-FLEC（金融経済教育推進機構）知るぽるとの家計管理・貯蓄に関する解説（使うお金と貯めるお金を分ける考え方）。(2)計算条件: 毎月3万円を12か月移した場合の単純合計で36万円。利息は含めない。(3)事実: 3万円×12か月=36万円の計算。自動入金や振替に手数料がかかる場合があること（銀行により異なる）。考え方・提案: 同じ口座だと使えるお金に見えやすい、別口座へ移すとよいという点は家計管理上の一般的な助言。仮定: 毎月3万円という金額。",
+   "caveat": "",
+   "start": 3.086,
+   "duration": 3.039
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "給料日に、貯める分を別の口座へ移しましょう。",
+   "caption": "給料日に、貯める分を別の口座へ移しましょう。",
+   "key_message": "給料日に別口座へ移す",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "貯金は口座を分ける",
+    "rows": [
+     {
+      "label": "給料日に別口座へ移す",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "(1)根拠: J-FLEC（金融経済教育推進機構）知るぽるとの家計管理・貯蓄に関する解説（使うお金と貯めるお金を分ける考え方）。(2)計算条件: 毎月3万円を12か月移した場合の単純合計で36万円。利息は含めない。(3)事実: 3万円×12か月=36万円の計算。自動入金や振替に手数料がかかる場合があること（銀行により異なる）。考え方・提案: 同じ口座だと使えるお金に見えやすい、別口座へ移すとよいという点は家計管理上の一般的な助言。仮定: 毎月3万円という金額。",
+   "caveat": "",
+   "start": 6.125,
+   "duration": 3.321
+  },
+  {
+   "index": 3,
+   "role": "example",
+   "narration": "仮に毎月3万円なら、1年で36万円です。",
+   "caption": "仮に毎月3万円なら、1年で36万円です。",
+   "key_message": "仮に毎月3万円なら、1年で36万円です",
+   "visual_type": "number",
+   "visual_data": {
+    "hero": "3万円"
+   },
+   "emphasis": [
+    "3万円",
+    "1年",
+    "36万円"
+   ],
+   "transition": "cut",
+   "source": "(1)根拠: J-FLEC（金融経済教育推進機構）知るぽるとの家計管理・貯蓄に関する解説（使うお金と貯めるお金を分ける考え方）。(2)計算条件: 毎月3万円を12か月移した場合の単純合計で36万円。利息は含めない。(3)事実: 3万円×12か月=36万円の計算。自動入金や振替に手数料がかかる場合があること（銀行により異なる）。考え方・提案: 同じ口座だと使えるお金に見えやすい、別口座へ移すとよいという点は家計管理上の一般的な助言。仮定: 毎月3万円という金額。",
+   "caveat": "",
+   "start": 9.446,
+   "duration": 3.746
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "自動入金を使うときは、手数料を確かめて。",
+   "caption": "自動入金を使うときは、手数料を確かめて。",
+   "key_message": "手数料を確認",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "貯金は口座を分ける",
+    "rows": [
+     {
+      "label": "手数料を確認",
+      "text": "",
+      "value": 0,
+      "line": 4
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "(1)根拠: J-FLEC（金融経済教育推進機構）知るぽるとの家計管理・貯蓄に関する解説（使うお金と貯めるお金を分ける考え方）。(2)計算条件: 毎月3万円を12か月移した場合の単純合計で36万円。利息は含めない。(3)事実: 3万円×12か月=36万円の計算。自動入金や振替に手数料がかかる場合があること（銀行により異なる）。考え方・提案: 同じ口座だと使えるお金に見えやすい、別口座へ移すとよいという点は家計管理上の一般的な助言。仮定: 毎月3万円という金額。",
+   "caveat": "",
+   "start": 13.192,
+   "duration": 3.274
+  },
+  {
+   "index": 5,
+   "role": "explanation",
+   "narration": "だから、貯金は給料口座に置いたままにしない。",
+   "caption": "だから、貯金は給料口座に置いたままにしない。",
+   "key_message": "だから、貯金は給料口座に置いたままにしない",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "(1)根拠: J-FLEC（金融経済教育推進機構）知るぽるとの家計管理・貯蓄に関する解説（使うお金と貯めるお金を分ける考え方）。(2)計算条件: 毎月3万円を12か月移した場合の単純合計で36万円。利息は含めない。(3)事実: 3万円×12か月=36万円の計算。自動入金や振替に手数料がかかる場合があること（銀行により異なる）。考え方・提案: 同じ口座だと使えるお金に見えやすい、別口座へ移すとよいという点は家計管理上の一般的な助言。仮定: 毎月3万円という金額。",
+   "caveat": "",
+   "start": 16.466,
+   "duration": 3.222
+  },
+  {
+   "index": 6,
+   "role": "cta",
+   "narration": "保存して給料日に見返そう。フォローで、毎日お金の話。",
+   "caption": "保存して給料日に見返そう。フォローで、毎日お金の話。",
+   "key_message": "保存して給料日に見返そう。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "(1)根拠: J-FLEC（金融経済教育推進機構）知るぽるとの家計管理・貯蓄に関する解説（使うお金と貯めるお金を分ける考え方）。(2)計算条件: 毎月3万円を12か月移した場合の単純合計で36万円。利息は含めない。(3)事実: 3万円×12か月=36万円の計算。自動入金や振替に手数料がかかる場合があること（銀行により異なる）。考え方・提案: 同じ口座だと使えるお金に見えやすい、別口座へ移すとよいという点は家計管理上の一般的な助言。仮定: 毎月3万円という金額。",
+   "caveat": "",
+   "start": 19.688,
+   "duration": 4.811
+  }
+ ],
+ "qa": {
+  "frames": [
+   "t=0.0s '貯金、給料口座に': marks in the top zone (162000 px)",
+   "t=0.0s '貯金、給料口座に': marks in the bottom zone (453600 px)",
+   "t=0.0s '貯金、給料口座に': marks in the right zone (142800 px)",
+   "t=0.0s '貯金、給料口座に': marks in the left zone (76800 px)",
+   "t=1.4s '入れたままにしていませんか？': marks in the top zone (162000 px)",
+   "t=1.4s '入れたままにしていませんか？': marks in the bottom zone (453600 px)",
+   "t=1.4s '入れたままにしていませんか？': marks in the right zone (142800 px)",
+   "t=1.4s '入れたままにしていませんか？': marks in the left zone (76800 px)",
+   "t=3.1s '同じ口座だと、': marks in the top zone (162000 px)",
+   "t=3.1s '同じ口座だと、': marks in the bottom zone (453600 px)",
+   "t=3.1s '同じ口座だと、': marks in the right zone (142800 px)",
+   "t=3.1s '同じ口座だと、': marks in the left zone (76800 px)",
+   "t=4.1s '全部使えるお金に見えます。': marks in the top zone (162000 px)",
+   "t=4.1s '全部使えるお金に見えます。': marks in the bottom zone (453600 px)",
+   "t=4.1s '全部使えるお金に見えます。': marks in the right zone (142800 px)",
+   "t=4.1s '全部使えるお金に見えます。': marks in the left zone (76800 px)",
+   "t=6.1s '給料日に、貯める分を別の': marks in the top zone (162000 px)",
+   "t=6.1s '給料日に、貯める分を別の': marks in the bottom zone (453600 px)",
+   "t=6.1s '給料日に、貯める分を別の': marks in the right zone (142800 px)",
+   "t=6.1s '給料日に、貯める分を別の': marks in the left zone (76800 px)",
+   "t=8.0s '口座へ移しましょう。': marks in the top zone (162000 px)",
+   "t=8.0s '口座へ移しましょう。': marks in the bottom zone (453600 px)",
+   "t=8.0s '口座へ移しましょう。': marks in the right zone (142800 px)",
+   "t=8.0s '口座へ移しましょう。': marks in the left zone (76800 px)",
+   "t=9.4s '仮に毎月3万円なら、': marks in the top zone (162000 px)",
+   "t=9.4s '仮に毎月3万円なら、': marks in the bottom zone (453600 px)",
+   "t=9.4s '仮に毎月3万円なら、': marks in the right zone (142800 px)",
+   "t=9.4s '仮に毎月3万円なら、': marks in the left zone (76800 px)",
+   "t=11.1s '1年で36万円です。': marks in the top zone (162000 px)",
+   "t=11.1s '1年で36万円です。': marks in the bottom zone (453600 px)",
+   "t=11.1s '1年で36万円です。': marks in the right zone (142800 px)",
+   "t=11.1s '1年で36万円です。': marks in the left zone (76800 px)",
+   "t=13.2s '自動入金を使うときは、': marks in the top zone (162000 px)",
+   "t=13.2s '自動入金を使うときは、': marks in the bottom zone (453600 px)",
+   "t=13.2s '自動入金を使うときは、': marks in the right zone (142800 px)",
+   "t=13.2s '自動入金を使うときは、': marks in the left zone (76800 px)",
+   "t=14.9s '手数料を確かめて。': marks in the top zone (162000 px)",
+   "t=14.9s '手数料を確かめて。': marks in the bottom zone (453600 px)",
+   "t=14.9s '手数料を確かめて。': marks in the right zone (142800 px)",
+   "t=14.9s '手数料を確かめて。': marks in the left zone (76800 px)",
+   "t=16.5s 'だから、貯金は給料口座に': marks in the top zone (162000 px)",
+   "t=16.5s 'だから、貯金は給料口座に': marks in the bottom zone (453600 px)",
+   "t=16.5s 'だから、貯金は給料口座に': marks in the right zone (142800 px)",
+   "t=16.5s 'だから、貯金は給料口座に': marks in the left zone (76800 px)",
+   "t=18.4s '置いたままにしない。': marks in the top zone (162000 px)",
+   "t=18.4s '置いたままにしない。': marks in the bottom zone (453600 px)",
+   "t=18.4s '置いたままにしない。': marks in the right zone (142800 px)",
+   "t=18.4s '置いたままにしない。': marks in the left zone (76800 px)",
+   "t=19.7s '保存して給料日に見返そう。': marks in the top zone (162000 px)",
+   "t=19.7s '保存して給料日に見返そう。': marks in the bottom zone (453600 px)",
+   "t=19.7s '保存して給料日に見返そう。': marks in the right zone (142800 px)",
+   "t=19.7s '保存して給料日に見返そう。': marks in the left zone (76800 px)",
+   "t=22.0s 'フォローで、': marks in the top zone (162000 px)",
+   "t=22.0s 'フォローで、': marks in the bottom zone (453600 px)",
+   "t=22.0s 'フォローで、': marks in the right zone (142800 px)",
+   "t=22.0s 'フォローで、': marks in the left zone (76800 px)",
+   "t=22.7s '毎日お金の話。': marks in the top zone (162000 px)",
+   "t=22.7s '毎日お金の話。': marks in the bottom zone (453600 px)",
+   "t=22.7s '毎日お金の話。': marks in the right zone (142800 px)",
+   "t=22.7s '毎日お金の話。': marks in the left zone (76800 px)"
+  ],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
