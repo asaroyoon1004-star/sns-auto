@@ -152,6 +152,17 @@ HOOK_TYPE_HINTS = {
 }
 
 
+def topic_guide(cfg, category):
+    """Per-category angles that grew or stalled (config categories.<c>.focus / avoid), for the script prompt."""
+    c = cfg["categories"][category]
+    out = ""
+    if c.get("focus"):
+        out += f"このカテゴリで再生が伸びた切り口（優先する）: {c['focus']}\n"
+    if c.get("avoid"):
+        out += f"このカテゴリで伸びなかった切り口（避ける）: {c['avoid']}\n"
+    return out
+
+
 def generate_with_claude(cfg, category, top_hooks=None, feedback=None, hook_type=None, extra_avoid=None, cooldown=True):
     import json
 
@@ -169,7 +180,8 @@ def generate_with_claude(cfg, category, top_hooks=None, feedback=None, hook_type
         f"hookの型: {hook_type}（hook_type にこの語をそのまま入れる）\n"
         + (f"型の意味: {hint}\n" if hint else "")
         + f"カテゴリ: {cat_label}\n"
-        f"今の時期に関心が高い話題（カテゴリに合えば優先、合わなければ無視）: {seasonal_hint(cfg, category, blocked)}\n"
+        + topic_guide(cfg, category)
+        + f"今の時期に関心が高い話題（カテゴリに合えば優先、合わなければ無視）: {seasonal_hint(cfg, category, blocked)}\n"
         f"直近の動画で扱ったので、今回は使わない話題: {'、'.join(sorted(blocked)) or 'なし'}\n"
         f"過去に作ったタイトル（重複禁止）: {avoid}{('、' + '、'.join(extra_avoid)) if extra_avoid else ''}\n"
         f"これまで再生数が良かったフック（型を参考に、内容は真似しない）:\n{hooks}\n\n"
