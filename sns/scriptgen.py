@@ -143,10 +143,12 @@ def seasonal_hint(cfg, category=None, blocked=()):
 # warnings and everyday scenes opened the ~1,000-view videos; plain statistics and rule explanations stalled under 250
 HOOK_ARMS = {"hook:statement": "言い切り", "hook:question": "疑問"}
 # 2026-11-27: weighted toward number- and loss-based openings (損失回避 749, 言い切り 458 median vs 警告 254 in the 11/27 report)
-HOOK_TYPES = {"損失回避": 3, "数字の衝撃": 3, "警告": 2, "身近な場面": 2, "逆説": 1, "疑問": 1, "比較": 1}
+# 2026-12-02: 言い切り added (460 median, n=24) and 疑問 dropped (196, n=34; the hook A/B's question arm lost 172 vs 237)
+HOOK_TYPES = {"言い切り": 3, "損失回避": 3, "数字の衝撃": 3, "警告": 2, "身近な場面": 2, "逆説": 1, "比較": 1}
 HOOK_TYPE_HINTS = {
     "損失回避": "知らずに払っている・もらい損ねている金額を、条件つきの具体的な数字で示す（例: 〇〇のままだと、年1万2千円の払いすぎ）",
     "数字の衝撃": "意外な数字を最初の3語以内に置く（例: 1日150円が、1年で5万4千円）",
+    "言い切り": "問いかけずに、やるべきこと・やめるべきことを一文で断言する（例: 〇〇のときは、△△をやめてください。）",
 }
 
 
