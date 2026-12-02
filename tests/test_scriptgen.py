@@ -228,3 +228,18 @@ class ShortFormatTests(unittest.TestCase):
                 s = g.next_script(CFG)
                 self.assertEqual(s["id"], "k1")
                 self.assertEqual(json.loads(stock.read_text(encoding="utf-8")), [])
+
+
+class TopicGuideTest(unittest.TestCase):
+    def test_focus_and_avoid_in_prompt_text(self):
+        cfg = {"categories": {"x": {"label": "X", "focus": "伸びた話", "avoid": "伸びない話"}, "y": {"label": "Y"}}}
+        out = g.topic_guide(cfg, "x")
+        self.assertIn("伸びた話", out)
+        self.assertIn("伸びない話", out)
+        self.assertEqual(g.topic_guide(cfg, "y"), "")
+
+    def test_every_category_has_a_guide(self):
+        import json, pathlib
+        cfg = json.loads((pathlib.Path(__file__).resolve().parent.parent / "config.json").read_text())
+        for c in cfg["categories"]:
+            self.assertIn("優先する", g.topic_guide(cfg, c))
