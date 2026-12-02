@@ -358,6 +358,11 @@ def validate(script, cfg):
     body = script["hook"] + "".join(script["lines"])
     if not script.get("affiliate") and "プロフィール" in body + script.get("cta", ""):
         problems.append("points to a profile link without an affiliate")
+    # words the advertiser's program rules forbid (config.affiliates.<key>.avoid)
+    avoid = (cfg["affiliates"].get(script.get("affiliate") or "", {}) or {}).get("avoid", [])
+    for w in avoid:
+        if w in body + script.get("cta", "") + script.get("title", ""):
+            problems.append(f"advertiser-banned word: {w}")
     if (script.get("category") == "invest_basic" or INVEST.search(body)) and not re.search(r"元本割れ|減る|下が|リスク|損", body):
         problems.append("invest script without a downside note")
     return problems + lint(script)

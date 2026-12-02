@@ -135,6 +135,18 @@ class ProfileLinkNeedsAffiliate(unittest.TestCase):
         self.assertIn("points to a profile link without an affiliate", g.validate(s, load_config()))
 
 
+class AdvertiserBannedWords(unittest.TestCase):
+    def test_avoid_words_flagged_only_for_that_affiliate(self):
+        from sns.common import load_config
+        cfg = load_config()
+        cfg["affiliates"]["sim"]["url"] = "https://example.com/sim"
+        s = dict(g.seed_by_id("s011"), affiliate="sim")
+        s["lines"] = list(s["lines"]) + ["MNP弾で乗り換えを繰り返す人もいます。"]
+        self.assertIn("advertiser-banned word: MNP弾", g.validate(s, cfg))
+        s["affiliate"] = None
+        self.assertNotIn("advertiser-banned word: MNP弾", g.validate(s, cfg))
+
+
 class TopicCooldown(unittest.TestCase):
     def queue(self, tmp, scripts):
         from pathlib import Path
