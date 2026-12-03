@@ -87,8 +87,11 @@ def publish(cfg):
             if name in done:
                 continue
             try:
-                meta["uploads"].append(fn(cfg, script, str(d / "video.mp4")))
+                res = fn(cfg, script, str(d / "video.mp4"))
+                meta["uploads"].append(res)
                 log(f"uploaded {d.name} to {name}")
+                if name == "tiktok" and res.get("mode") == "inbox":
+                    upload_tiktok.note_draft(d.name, res["caption"])
             except Exception as e:
                 meta.setdefault("errors", []).append(f"{name}: {e!r}"[:500])
                 failures.append(f"{d.name} -> {name}")

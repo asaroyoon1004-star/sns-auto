@@ -128,8 +128,8 @@ python -m sns.auth_youtube
    - Platforms：**Web** にチェックし、Website URL に `https://<ユーザー名>.github.io/sns-auto/`
 4. 「Add products」で **Login Kit** と **Content Posting API** を追加
    - Login Kit の Redirect URI に `https://<ユーザー名>.github.io/sns-auto/`
-   - Content Posting API の **Direct Post** をオン（審査後の完全自動投稿用）
-5. Scopes で `user.info.basic` `user.info.stats` `video.upload` `video.publish` `video.list` を追加
+   - Content Posting API は **Upload to inbox（下書き）** を使います。Direct Post は自分専用のツールでは審査が通らないため使いません（2026-12-02 否認）
+5. Scopes で `user.info.basic` `user.info.stats` `video.upload` `video.list` を追加（`video.publish` は不要）
 
 ### 3-3. URLの所有確認
 1. アプリ画面上部の「URL properties」→ Production になっていることを確認 →「Verify properties」
@@ -161,9 +161,12 @@ Windows は 2-4 と同じく `$env:名前="値"` の形で3つ設定してから
 2. リンク集のページに戻ってきたら、**アドレスバーのURL全体**（`?code=...` を含む）をコピーしてターミナルに貼り付け
 3. `TIKTOK_REFRESH_TOKEN = ...` を控え、1-5 の手順で3つ登録
 
-### 3-6. 審査が通る前と後
-- **通る前**：動画は TikTok アプリの「受信箱（下書き）」に届きます。アプリの通知から開いて投稿ボタンを押すだけです（キャプションは README の通り自動で作られます）
-- **通った後**：`config.json` の `"mode": "inbox"` を `"mode": "direct"` に書き換えて保存すると、完全自動で公開投稿されます
+### 3-6. 下書きを投稿する（毎日）
+- 動画は TikTok アプリの「受信箱（下書き）」に届きます。通知から開いて投稿します
+- 下書きにはキャプションが付きません。GitHub の `data/tiktok_drafts.md`（新しい順）か、その回の Actions 実行結果の Summary にあるキャプションをコピーして貼ってください
+- 投稿画面の「その他のオプション」で「AI生成コンテンツ」をオンにします
+- `config.json` の `"mode"` は `"inbox"` のままにします。`"direct"` は Direct Post の審査が必要で、自分専用のツールでは通りません
+- 3-5 で「scope」のエラーが出たら、アプリ画面で承認済みのスコープだけを `TIKTOK_SCOPES` に入れて再実行します（例：`export TIKTOK_SCOPES="user.info.basic,video.upload"`）
 - リフレッシュトークンは約1年で期限が切れます。実行結果に「new refresh token」の通知が出たら 3-5 をやり直してください
 
 ---

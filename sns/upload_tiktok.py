@@ -1,14 +1,26 @@
 """TikTok upload via the Content Posting API.
 
-mode "inbox"  : the video lands in the TikTok app's inbox as a draft; you tap Post (works before app audit).
-mode "direct" : posts publicly; requires the app to pass TikTok's audit (unaudited apps can only post SELF_ONLY).
+mode "inbox"  : the video lands in the TikTok app's inbox as a draft; you tap Post. This is the production mode.
+               Inbox drafts carry no caption, so each upload's caption is written to data/tiktok_drafts.md
+               (newest first) and to the GitHub Actions run summary, to copy when posting.
+mode "direct" : posts publicly; requires TikTok's Direct Post audit, which does not approve tools that post only
+                to the operator's own account (rejected 2026-12-02). Kept for reference; not used.
 
 Env: TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN  (get them once with `python -m sns.auth_tiktok`).
 """
 import math
 import os
+from pathlib import Path
 
 import requests
+
+from .common import DATA
+
+DRAFTS = DATA / "tiktok_drafts.md"
+DRAFTS_KEEP = 30
+DRAFTS_HEADER = ("# TikTok 下書きのキャプション\n\n"
+                 "TikTokの受信箱に届いた下書きを投稿するときに、下のキャプションをコピーして貼ってください。"
+                 "投稿画面の「その他のオプション」で「AI生成コンテンツ」をオンにします。新しい順です。\n")
 
 API = "https://open.tiktokapis.com/v2"
 CHUNK = 10 * 1024 * 1024
@@ -83,6 +95,20 @@ def upload(cfg, script, video_path):
             if pr.status_code not in (200, 201, 206):
                 raise RuntimeError(f"TikTok chunk {i} failed: {pr.status_code} {pr.text[:200]}")
     return {"platform": "tiktok", "id": publish_id, "mode": mode, "caption": caption(script)}
+
+
+def note_draft(name, caption_text, path=None, summary=None):
+    """Keep the caption of an inbox draft where it can be copied: data/tiktok_drafts.md + the run summary."""
+    path = Path(path or DRAFTS)
+    entry = f"## {name}\n\n```\n{caption_text}\n```\n"
+    old = path.read_text(encoding="utf-8") if path.exists() else ""
+    entries = [entry] + ["## " + e.strip("\n") + "\n" for e in old.split("\n## ")[1:]]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(DRAFTS_HEADER + "".join("\n" + e for e in entries[:DRAFTS_KEEP]), encoding="utf-8")
+    summary = summary if summary is not None else os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write(f"### TikTok 下書きのキャプション（{name}）\n\n```\n{caption_text}\n```\n\n")
 
 
 def stats(_video_ids=None):
