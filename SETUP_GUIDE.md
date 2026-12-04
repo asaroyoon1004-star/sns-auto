@@ -56,7 +56,7 @@ pip install requests
 | 名前 | どこで手に入るか |
 |---|---|
 | `YT_CLIENT_ID` `YT_CLIENT_SECRET` `YT_REFRESH_TOKEN` | 2 |
-| `TIKTOK_CLIENT_KEY` `TIKTOK_CLIENT_SECRET` `TIKTOK_REFRESH_TOKEN` | 3 |
+| `TIKTOK_CLIENT_KEY` `TIKTOK_CLIENT_SECRET` `TIKTOK_REFRESH_TOKEN` | 3（3-5 のコマンドが自動で登録） |
 | `ANTHROPIC_API_KEY` | 4 |
 
 ### 1-6. 動作確認
@@ -145,28 +145,28 @@ python -m sns.auth_youtube
 
 審査中でも、アプリ画面上部を **Sandbox** に切り替え、Sandbox 設定で自分のアカウントをテストユーザーに追加すれば、次の 3-5 と下書き投稿を試せます（Sandbox 中は Client key と secret が Sandbox 用のものになる点に注意）。
 
-### 3-5. リフレッシュトークンを取る
-アプリ画面の「Client key」と「Client secret」を控えて、パソコンで実行します。
+### 3-5. TikTokをつなぐ（コマンド1回で3つのキーがGitHubに入る）
+準備（初回だけ）：GitHub CLI を https://cli.github.com から入れて、ターミナルで `gh auth login` を実行し、画面の案内どおり GitHub にログインします。
 
-Mac：
 ```bash
-export TIKTOK_CLIENT_KEY="Client key"
-export TIKTOK_CLIENT_SECRET="Client secret"
-export TIKTOK_REDIRECT="https://<ユーザー名>.github.io/sns-auto/"
+gh repo clone <ユーザー名>/sns-auto && cd sns-auto   # 2回目以降は cd sns-auto && git pull
+pip install requests
 python -m sns.auth_tiktok
 ```
-Windows は 2-4 と同じく `$env:名前="値"` の形で3つ設定してから `python -m sns.auth_tiktok`。
 
-1. 表示されたURLを開き、3-1 のアカウントで許可
-2. リンク集のページに戻ってきたら、**アドレスバーのURL全体**（`?code=...` を含む）をコピーしてターミナルに貼り付け
-3. `TIKTOK_REFRESH_TOKEN = ...` を控え、1-5 の手順で3つ登録
+1. 「Client key」「Client secret」を聞かれたら、TikTok 開発者ページのアプリ画面（Manage apps → sns-auto → App details の上の方）からコピーして貼り付け（画面には表示されません）
+2. ブラウザで TikTok の許可画面が開くので、3-1 のアカウントで「許可」
+3. リンク集のページに戻ってきたら、**アドレスバーのURL全体**（`?code=...` を含む）をコピーしてターミナルに貼り付け
+4. 「完了: TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN を保存しました」と出れば終わり。キーやトークンは画面に出ません
+
+TikTok が権限を受け付けないときは、権限を減らして許可画面をもう一度開きます（同じ手順でもう一度許可）。GitHub CLI が使えないときは `python -m sns.auth_tiktok --print` で表示されたトークンを 1-5 の手順で登録します。
 
 ### 3-6. 下書きを投稿する（毎日）
 - 動画は TikTok アプリの「受信箱（下書き）」に届きます。通知から開いて投稿します
 - 下書きにはキャプションが付きません。GitHub の `data/tiktok_drafts.md`（新しい順）か、その回の Actions 実行結果の Summary にあるキャプションをコピーして貼ってください
 - 投稿画面の「その他のオプション」で「AI生成コンテンツ」をオンにします
 - `config.json` の `"mode"` は `"inbox"` のままにします。`"direct"` は Direct Post の審査が必要で、自分専用のツールでは通りません
-- 3-5 で「scope」のエラーが出たら、アプリ画面で承認済みのスコープだけを `TIKTOK_SCOPES` に入れて再実行します（例：`export TIKTOK_SCOPES="user.info.basic,video.upload"`）
+- 権限を自分で指定したいときは `TIKTOK_SCOPES` に入れて 3-5 を実行します（例：`export TIKTOK_SCOPES="user.info.basic,video.upload"`）
 - リフレッシュトークンは約1年で期限が切れます。実行結果に「new refresh token」の通知が出たら 3-5 をやり直してください
 
 ---
