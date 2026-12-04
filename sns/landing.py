@@ -59,6 +59,10 @@ def build(cfg):
                      f'<span class="pr">PR</span>{html.escape(a["label"])}<span class="arrow">›</span></a>')
     if not cards:
         cards.append('<p class="empty">リンクは準備中です。 / Links coming soon.</p>')
+    from .products import live
+    own = [f'<a class="card" href="{html.escape(p["url"])}" rel="noopener" target="_blank">'
+           f'{html.escape(p["label"])}<span class="arrow">›</span></a>' for p in live(cfg).values()]
+    own_html = ("<h2>運営者の記事 / Articles by the operator</h2>" + "".join(own)) if own else ""
     page = head(lc["title"]) + header(name) + f"""<main>
 <div class="hero"><img src="icon.png" alt="{html.escape(name)}"><div>
 <h1>{html.escape(name)}</h1>
@@ -78,6 +82,7 @@ def build(cfg):
 <li>Does not access, collect or share data of any other users.</li>
 </ul>
 
+{own_html}
 <h2>紹介サービス / Featured services</h2>
 {''.join(cards)}
 <p class="note">{html.escape(lc['disclosure'])}</p>
