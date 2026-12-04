@@ -33,7 +33,7 @@ python -m sns.revenue_model --all         # 収益シミュレーション
 
 1. **GitHub**：このフォルダを公開リポジトリとして置き、Settings → Pages で `main` ブランチの `/docs` を公開（秘密情報は Secrets に入れるので公開しても漏れない）。
 2. **YouTube**：チャンネル作成 → Google Cloud で YouTube Data API v3 を有効化、OAuth クライアント（デスクトップアプリ）作成 → `python -m sns.auth_youtube` でリフレッシュトークン取得。
-3. **TikTok**：アカウント作成（個人アカウント） → developers.tiktok.com でアプリ作成、Content Posting API を追加 → `python -m sns.auth_tiktok`。審査前は「下書き（inbox）」に届くのでアプリで投稿ボタンを押す。審査通過後は `config.json` の `tiktok.mode` を `direct` にすると完全自動。
+3. **TikTok**：アカウント作成（個人アカウント） → developers.tiktok.com でアプリ作成、Content Posting API を追加 → `python -m sns.auth_tiktok`。動画は「下書き（inbox）」に届くので、`data/tiktok_drafts.md` のキャプションを貼ってアプリで投稿する。Direct Post（完全自動の公開投稿）は自分専用ツールでは審査が通らないので使わない。
 4. **Anthropic**：API キーを発行（台本を毎回新規生成するため。なくても seed の30本で回る）。
 5. **GitHub Secrets** に登録：`ANTHROPIC_API_KEY` `YT_CLIENT_ID` `YT_CLIENT_SECRET` `YT_REFRESH_TOKEN` `TIKTOK_CLIENT_KEY` `TIKTOK_CLIENT_SECRET` `TIKTOK_REFRESH_TOKEN`
 6. **ASP**：A8.net などに登録し、`config.json` の `affiliates` 6件に提携後のURLを貼る。各SNSのプロフィールに GitHub Pages のURLを設定。
