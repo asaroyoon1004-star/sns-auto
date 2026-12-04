@@ -13,7 +13,7 @@ import argparse
 import os
 from datetime import datetime, timezone
 
-from . import analytics, landing, upload_tiktok, upload_youtube
+from . import analytics, landing, products, upload_tiktok, upload_youtube
 from .common import DATA, QUEUE, load_config, read_json, write_json, log
 from .scriptgen import HOOK_ARMS, assign_design, assign_variant, next_script, refill_stock, seed_by_id
 
@@ -27,6 +27,7 @@ def make(cfg, count, seed_only=False, seed_id=None):
         s = seed_by_id(seed_id) if seed_id else next_script(cfg, top_hooks=top_hooks, seed_only=seed_only,
                                                              hook_type=HOOK_ARMS.get(arm))
         s["variant"] = arm if s.get("hook_type") else ""
+        s["product"] = products.match(cfg, s)  # own article on the same topic, pointed to in the outro
         cfg["video"]["design"] = assign_design(cfg)  # may differ per video when video.design_arms is set
         stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
         d = QUEUE / f"{stamp}-{s['id']}"
@@ -85,6 +86,12 @@ def publish(cfg):
         done = {u["platform"] for u in meta["uploads"]}
         for name, fn in targets:
             if name in done:
+                continue
+            p = products.get(cfg, script)
+            if name == "tiktok" and p and not p.get("tiktok", True):
+                # the video points to a link that the TikTok profile does not have
+                meta["uploads"].append({"platform": "tiktok", "skipped": f"product {script['product']} has no TikTok link"})
+                log(f"skipped {d.name} on tiktok (points to a link TikTok does not have)")
                 continue
             try:
                 res = fn(cfg, script, str(d / "video.mp4"))

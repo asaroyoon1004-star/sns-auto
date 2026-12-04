@@ -451,8 +451,11 @@ def caption_timeline(segs, durations, spoken, cap, v4):
 
 
 def outro_for(cfg, script):
-    """The closing line: the follow request by default, or a comment request for the `outro:comment` experiment arm."""
+    """The closing line: the product's pointer when the video is about one, else the follow request, or a comment request for the `outro:comment` experiment arm."""
     v = cfg["video"]
+    p = (cfg.get("products") or {}).get(script.get("product") or "")
+    if p and p.get("outro"):  # points to the operator's own article on this topic
+        return p["outro"]
     if script.get("variant") == "outro:comment":
         by_cat = v.get("outro_comment") or {}
         return by_cat.get(script.get("category"), by_cat.get("default", ""))

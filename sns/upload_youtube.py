@@ -37,6 +37,9 @@ def build_metadata(cfg, script):
     desc = [script["hook"], "", *script["lines"], "", script["cta"], ""]
     if script.get("affiliate"):
         desc.append("※概要欄・プロフィールのリンクにはアフィリエイト広告（PR）を含みます。")
+    product = (cfg.get("products") or {}).get(script.get("product") or "")
+    if product and product.get("description"):
+        desc += [product["description"], product["url"], ""]
     if script.get("reference"):
         desc.append(f"参考: {script['reference']}")
     desc += ["※この動画はAI音声・AIで作成した台本と字幕を使っています（内容は人の基準とチェック項目で確認）。"
