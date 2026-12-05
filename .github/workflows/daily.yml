@@ -3,11 +3,12 @@ on:
   schedule:
     # 2026-12-02: all three posts moved to 01-06 JST. Weeks 44-48: videos made 01-06 JST had a median of
     # ~900-1,000 views every week vs ~150-250 for the 12:00 / 20:00 JST runs (same category mix).
-    # 2026-12-05: GitHub starts these runs 0.5-13 h late and skipped the whole night of Dec 2-3, so three
-    # fixed times gave 0, 2 and 0 posts in the window on Dec 3, 4 and 5 JST. Now the run is started every
-    # 10 minutes from 00:00 to 05:59 JST and sns.slot_gate posts only inside 01-06 JST, at most 3 a night,
-    # 60+ minutes apart (config.json slot_gate). Skipped runs stop after the gate (~15 s, no install).
-    - cron: "*/10 15-20 * * *"
+    # 2026-12-05: GitHub starts these runs 0.5-13 h late (Dec 4-6: about 6-8 h) and skipped the whole night of
+    # Dec 2-3, so three fixed times gave 0, 2, 0 and 0 posts in the window on Dec 3-6 JST. A fixed time can't
+    # be aimed at the window, so the run is started every 10 minutes around the clock and sns.slot_gate posts
+    # only inside 01-06 JST, at most 3 a night, 60+ minutes apart (config.json slot_gate). However late GitHub
+    # is, some starts land in the window. Skipped runs stop after the gate (~15 s, no install; public repo).
+    - cron: "*/10 * * * *"
   workflow_dispatch:
     inputs:
       seed_id:

@@ -1,8 +1,8 @@
 """Decide whether this scheduled run should post (stdlib only, runs before any install).
 
 GitHub's schedule on this repo is late by 0.5-13 hours and sometimes skips a whole night
-(Dec 2-4: 0, 2 and 0 posts landed in 01-06 JST out of 3 a night). So the workflow is started
-many times a night and this gate lets a run post only when:
+(Dec 3-6 JST: 0, 2, 0 and 0 posts landed in 01-06 JST out of 3 a night). So the workflow is
+started every 10 minutes around the clock and this gate lets a run post only when:
   - it is inside the window (JST hours, end exclusive),
   - fewer than per_night videos have been posted in tonight's window,
   - the last post was at least min_gap_min minutes ago.
