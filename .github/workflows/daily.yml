@@ -3,10 +3,11 @@ on:
   schedule:
     # 2026-12-02: all three posts moved to 01-06 JST. Weeks 44-48: videos made 01-06 JST had a median of
     # ~900-1,000 views every week vs ~150-250 for the 12:00 / 20:00 JST runs (same category mix).
-    # Off-the-hour minutes, because GitHub delays runs scheduled at :00 the most.
-    - cron: "17 16 * * *"  # 01:17 JST
-    - cron: "17 18 * * *"  # 03:17 JST
-    - cron: "47 19 * * *"  # 04:47 JST
+    # 2026-12-05: GitHub starts these runs 0.5-13 h late and skipped the whole night of Dec 2-3, so three
+    # fixed times gave 0, 2 and 0 posts in the window on Dec 3, 4 and 5 JST. Now the run is started every
+    # 10 minutes from 00:00 to 05:59 JST and sns.slot_gate posts only inside 01-06 JST, at most 3 a night,
+    # 60+ minutes apart (config.json slot_gate). Skipped runs stop after the gate (~15 s, no install).
+    - cron: "*/10 15-20 * * *"
   workflow_dispatch:
     inputs:
       seed_id:
@@ -22,11 +23,25 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: slot gate
+        id: gate
+        run: python3 -m sns.slot_gate
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.go == 'true'
         with: { python-version: "3.12", cache: pip }
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk
+      - name: install ffmpeg + fonts
+        if: steps.gate.outputs.go == 'true'
+        # Dec 4 03:08 JST: apt-get hung until the 30-minute job limit and that night lost a post.
+        run: |
+          for i in 1 2 3; do
+            timeout 240 bash -c 'sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk' && exit 0
+            echo "apt attempt $i failed or timed out"; sleep 10
+          done
+          exit 1
       - run: pip install -r requirements.txt
+        if: steps.gate.outputs.go == 'true'
       - name: make + publish
+        if: steps.gate.outputs.go == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -38,10 +53,10 @@ jobs:
           SEED_ID: ${{ github.event.inputs.seed_id }}
         run: python -m sns.pipeline daily ${SEED_ID:+--seed-id "$SEED_ID"}
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.gate.outputs.go == 'true'
         with: { name: "videos-${{ github.run_id }}", path: "data/queue/*/video.mp4", retention-days: 14, if-no-files-found: ignore }
       - name: save state
-        if: always()
+        if: always() && steps.gate.outputs.go == 'true'
         run: |
           git config user.name "sns-bot"
           git config user.email "sns-bot@users.noreply.github.com"
