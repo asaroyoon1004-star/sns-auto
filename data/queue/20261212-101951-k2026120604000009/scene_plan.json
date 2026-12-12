@@ -1,0 +1,136 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "月4万円の食費、週1万円に分けると使いすぎに気づけます。",
+   "caption": "月4万円の食費、週1万円に分けると使いすぎに気づけます。",
+   "key_message": "月4万円の食費、週1万円に分けると使いすぎに気づけます",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "4万円",
+    "1万円"
+   ],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法。仮定: 月4万円を4週で割って週1万円とした例。効果は個人差があり、意見として言っている。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 4.397
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "月の予算のままだと、月末に足りなくなりがちです。",
+   "caption": "月の予算のままだと、月末に足りなくなりがちです。",
+   "key_message": "月の予算は崩れやすい",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "週ごとの食費",
+    "rows": [
+     {
+      "label": "月の予算は崩れやすい",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法。仮定: 月4万円を4週で割って週1万円とした例。効果は個人差があり、意見として言っている。",
+   "caveat": "",
+   "start": 4.397,
+   "duration": 3.394
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "4で割って、週ごとに使える金額を決めます。",
+   "caption": "4で割って、週ごとに使える金額を決めます。",
+   "key_message": "4で割って週ごとに",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "週ごとの食費",
+    "rows": [
+     {
+      "label": "4で割って週ごとに",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [
+    "4"
+   ],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法。仮定: 月4万円を4週で割って週1万円とした例。効果は個人差があり、意見として言っている。",
+   "caveat": "",
+   "start": 7.791,
+   "duration": 3.233
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "余った週の分は、次の週に回さず貯金へ移します。",
+   "caption": "余った週の分は、次の週に回さず貯金へ移します。",
+   "key_message": "余りは貯金へ",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "週ごとの食費",
+    "rows": [
+     {
+      "label": "余りは貯金へ",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法。仮定: 月4万円を4週で割って週1万円とした例。効果は個人差があり、意見として言っている。",
+   "caveat": "",
+   "start": 11.024,
+   "duration": 3.691
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、食費は月ではなく、週の単位で管理してください。",
+   "caption": "だから、食費は月ではなく、週の単位で管理してください。",
+   "key_message": "だから、食費は月ではなく、週の単位で管理してください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法。仮定: 月4万円を4週で割って週1万円とした例。効果は個人差があり、意見として言っている。",
+   "caveat": "",
+   "start": 14.715,
+   "duration": 4.091
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して試してね。フォローで、毎日お金の話。",
+   "caption": "保存して試してね。フォローで、毎日お金の話。",
+   "key_message": "保存して試してね。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法。仮定: 月4万円を4週で割って週1万円とした例。効果は個人差があり、意見として言っている。",
+   "caveat": "",
+   "start": 18.806,
+   "duration": 4.174
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
