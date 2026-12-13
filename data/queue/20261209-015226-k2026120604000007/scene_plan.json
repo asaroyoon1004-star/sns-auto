@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "実は、給料を受け取る前に貯金できる制度があります。",
+   "caption": "実は、給料を受け取る前に貯金できる制度があります。",
+   "key_message": "実は、給料を受け取る前に貯金できる制度があります",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 勤労者財産形成促進制度。事実: 事業主が給与から天引きして金融機関に払い込む、導入している勤務先のみ。非課税の条件などは省略。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.61
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "財形貯蓄は、勤務先が給料から天引きして積み立てます。",
+   "caption": "財形貯蓄は、勤務先が給料から天引きして積み立てます。",
+   "key_message": "給料から天引き",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "財形貯蓄",
+    "rows": [
+     {
+      "label": "給料から天引き",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 勤労者財産形成促進制度。事実: 事業主が給与から天引きして金融機関に払い込む、導入している勤務先のみ。非課税の条件などは省略。",
+   "caveat": "",
+   "start": 3.61,
+   "duration": 3.924
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "手元に入る前に引かれるので、使いにくいのが利点です。",
+   "caption": "手元に入る前に引かれるので、使いにくいのが利点です。",
+   "key_message": "手元に入る前に引く",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "財形貯蓄",
+    "rows": [
+     {
+      "label": "手元に入る前に引く",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 勤労者財産形成促進制度。事実: 事業主が給与から天引きして金融機関に払い込む、導入している勤務先のみ。非課税の条件などは省略。",
+   "caveat": "",
+   "start": 7.534,
+   "duration": 3.654
+  },
+  {
+   "index": 3,
+   "role": "caveat",
+   "narration": "ただし、勤務先に制度がある場合だけ使えます。",
+   "caption": "ただし、勤務先に制度がある場合だけ使えます。",
+   "key_message": "会社に制度があれば",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "財形貯蓄",
+    "rows": [
+     {
+      "label": "会社に制度があれば",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 勤労者財産形成促進制度。事実: 事業主が給与から天引きして金融機関に払い込む、導入している勤務先のみ。非課税の条件などは省略。",
+   "caveat": "ただし、勤務先に制度がある場合だけ使えます。",
+   "start": 11.188,
+   "duration": 3.26
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、まず会社の福利厚生に財形があるか確認してください。",
+   "caption": "だから、まず会社の福利厚生に財形があるか確認してください。",
+   "key_message": "だから、まず会社の福利厚生に財形があるか確認してください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 勤労者財産形成促進制度。事実: 事業主が給与から天引きして金融機関に払い込む、導入している勤務先のみ。非課税の条件などは省略。",
+   "caveat": "",
+   "start": 14.448,
+   "duration": 4.121
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して確認を。フォローで、毎日お金の話。",
+   "caption": "保存して確認を。フォローで、毎日お金の話。",
+   "key_message": "保存して確認を。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 勤労者財産形成促進制度。事実: 事業主が給与から天引きして金融機関に払い込む、導入している勤務先のみ。非課税の条件などは省略。",
+   "caveat": "",
+   "start": 18.569,
+   "duration": 4.252
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}

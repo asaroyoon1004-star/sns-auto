@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "生の鶏肉、洗ってから切るのはやめてください。",
+   "caption": "生の鶏肉、洗ってから切るのはやめてください。",
+   "key_message": "生の鶏肉、洗ってから切るのはやめてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省・厚生労働省（生の鶏肉を洗うとカンピロバクターなどが周囲に飛び散る。中心部を75℃で1分以上加熱）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.102
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "洗うと、肉に付いた菌が水と一緒にシンクへ飛び散ります。",
+   "caption": "洗うと、肉に付いた菌が水と一緒にシンクへ飛び散ります。",
+   "key_message": "洗うと菌が飛ぶ",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "鶏肉の扱い",
+    "rows": [
+     {
+      "label": "洗うと菌が飛ぶ",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省・厚生労働省（生の鶏肉を洗うとカンピロバクターなどが周囲に飛び散る。中心部を75℃で1分以上加熱）。",
+   "caveat": "",
+   "start": 3.102,
+   "duration": 3.809
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "菌は、まわりの野菜や食器に移ることがあります。",
+   "caption": "菌は、まわりの野菜や食器に移ることがあります。",
+   "key_message": "野菜や食器に移る",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "鶏肉の扱い",
+    "rows": [
+     {
+      "label": "野菜や食器に移る",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省・厚生労働省（生の鶏肉を洗うとカンピロバクターなどが周囲に飛び散る。中心部を75℃で1分以上加熱）。",
+   "caveat": "",
+   "start": 6.911,
+   "duration": 3.187
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "菌は、中心までしっかり加熱すれば死にます。",
+   "caption": "菌は、中心までしっかり加熱すれば死にます。",
+   "key_message": "中までよく加熱",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "鶏肉の扱い",
+    "rows": [
+     {
+      "label": "中までよく加熱",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省・厚生労働省（生の鶏肉を洗うとカンピロバクターなどが周囲に飛び散る。中心部を75℃で1分以上加熱）。",
+   "caveat": "",
+   "start": 10.098,
+   "duration": 3.073
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、生の鶏肉は洗わずに、中までよく焼いてください。",
+   "caption": "だから、生の鶏肉は洗わずに、中までよく焼いてください。",
+   "key_message": "だから、生の鶏肉は洗わずに、中までよく焼いてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省・厚生労働省（生の鶏肉を洗うとカンピロバクターなどが周囲に飛び散る。中心部を75℃で1分以上加熱）。",
+   "caveat": "",
+   "start": 13.171,
+   "duration": 4.063
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して家族にも。フォローで、毎日お金の話。",
+   "caption": "保存して家族にも。フォローで、毎日お金の話。",
+   "key_message": "保存して家族にも。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省・厚生労働省（生の鶏肉を洗うとカンピロバクターなどが周囲に飛び散る。中心部を75℃で1分以上加熱）。",
+   "caveat": "",
+   "start": 17.234,
+   "duration": 4.269
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "買うのをやめた500円、その場で貯金口座へ。",
+   "caption": "買うのをやめた500円、その場で貯金口座へ。",
+   "key_message": "買うのをやめた500円、その場で貯金口座へ",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "500円"
+   ],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（つもり貯金）。仮定: 週3回×500円×約4.3週=約6,450円を『およそ6千円』とした。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.053
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "我慢しただけだと、そのお金は別の買い物に消えます。",
+   "caption": "我慢しただけだと、そのお金は別の買い物に消えます。",
+   "key_message": "我慢だけだと消える",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "やめた分を貯める",
+    "rows": [
+     {
+      "label": "我慢だけだと消える",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（つもり貯金）。仮定: 週3回×500円×約4.3週=約6,450円を『およそ6千円』とした。",
+   "caveat": "",
+   "start": 3.053,
+   "duration": 3.513
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "スマホの銀行アプリで、その場で貯金用の口座に移します。",
+   "caption": "スマホの銀行アプリで、その場で貯金用の口座に移します。",
+   "key_message": "その場で口座へ移す",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "やめた分を貯める",
+    "rows": [
+     {
+      "label": "その場で口座へ移す",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（つもり貯金）。仮定: 週3回×500円×約4.3週=約6,450円を『およそ6千円』とした。",
+   "caveat": "",
+   "start": 6.566,
+   "duration": 3.921
+  },
+  {
+   "index": 3,
+   "role": "example",
+   "narration": "仮に週3回500円なら、1か月でおよそ6千円です。",
+   "caption": "仮に週3回500円なら、1か月でおよそ6千円です。",
+   "key_message": "週3回500円",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "やめた分を貯める",
+    "rows": [
+     {
+      "label": "週3回500円",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [
+    "3",
+    "500円",
+    "1か月",
+    "6千円"
+   ],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（つもり貯金）。仮定: 週3回×500円×約4.3週=約6,450円を『およそ6千円』とした。",
+   "caveat": "",
+   "start": 10.487,
+   "duration": 4.008
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、やめた分は、すぐに貯金口座へ移してください。",
+   "caption": "だから、やめた分は、すぐに貯金口座へ移してください。",
+   "key_message": "だから、やめた分は、すぐに貯金口座へ移してください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（つもり貯金）。仮定: 週3回×500円×約4.3週=約6,450円を『およそ6千円』とした。",
+   "caveat": "",
+   "start": 14.495,
+   "duration": 3.868
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存してやってみて。フォローで、毎日お金の話。",
+   "caption": "保存してやってみて。フォローで、毎日お金の話。",
+   "key_message": "保存してやってみて。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（つもり貯金）。仮定: 週3回×500円×約4.3週=約6,450円を『およそ6千円』とした。",
+   "caveat": "",
+   "start": 18.363,
+   "duration": 4.167
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
