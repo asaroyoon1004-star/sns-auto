@@ -9,9 +9,10 @@ from collections import defaultdict
 from datetime import datetime, timezone
 
 from . import upload_tiktok, upload_youtube
-from .common import DATA, ROOT, METRICS, QUEUE, WEIGHTS, read_json, write_json, log
+from .common import DATA, ROOT, METRICS, QUEUE, WEIGHTS, load_config, read_json, write_json, log
 from .scriptgen import hook_style
 
+HOOK_LABELS = DATA / "hook_labels.json"
 FIELDS = ["collected_at", "item", "platform", "video_id", "category", "hook_type", "hook", "views", "likes", "comments", "shares",
           # added for the research loop: what was tested, and how far / how well people watched
           "variant", "design", "slot_jst", "duration", "avg_view_pct", "avg_view_sec", "subs_gained", "engaged_views",
@@ -29,13 +30,15 @@ def _age_hours(meta, now):
     return round((now - made).total_seconds() / 3600, 1)
 
 
-def _context(d, meta, s):
-    """Fields that describe the video itself, so results can be compared by time slot, length and A/B arm."""
+def _context(d, meta, s, labels=None):
+    """Fields that describe the video itself, so results can be compared by time slot, length and A/B arm.
+    labels: hook -> hook type for scripts without one (decision model, see hook_label); else the regex label."""
     slot = ""
     if meta.get("created_at"):
         hour = (int(meta["created_at"][9:11]) + 9) % 24  # created_at is a UTC stamp YYYYMMDD-HHMMSS
         slot = f"{hour:02d}"
-    return dict(item=d.name, category=s.get("category"), hook_type=s.get("hook_type") or hook_style(s.get("hook") or ""), hook=s.get("hook"),
+    return dict(item=d.name, category=s.get("category"), hook_type=s.get("hook_type") or (labels or {}).get(s.get("hook")) or hook_style(s.get("hook") or ""),
+                hook=s.get("hook"),
                 variant=s.get("variant", ""), design=meta.get("design", "v1"), slot_jst=slot, duration=meta.get("duration", ""),
                 age_hours=_age_hours(meta, datetime.now(timezone.utc)))
 
@@ -62,10 +65,29 @@ def _items():
             yield d, meta, read_json(d / "script.json", {})
 
 
+def hook_labels(items, cfg=None):
+    """Decision-model hook types for scripts without hook_type, cached in data/hook_labels.json (seed hooks don't
+    change, so each is asked once). Empty when decisions are off or unavailable: callers then keep hook_style()."""
+    from . import decide, hook_label
+    cfg = cfg if cfg is not None else load_config()
+    if not decide.settings(cfg)["enabled"]:
+        return {}
+    cache = read_json(HOOK_LABELS, {})
+    todo = sorted({s.get("hook") for _, _, s in items if s.get("hook") and not s.get("hook_type")} - set(cache))
+    if todo and decide.available():
+        for h, (lab, src, p) in zip(todo, hook_label.label_many(todo, cfg)):
+            if src == "decision":
+                cache[h] = lab
+        write_json(HOOK_LABELS, cache)
+        log(f"hook labels: {decide.STATS}")
+    return cache
+
+
 def collect():
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     rows = []
     items = list(_items())
+    labels = hook_labels(items)
     if upload_youtube.configured():
         ids = {u["id"]: (d, m, s) for d, m, s in items for u in m.get("uploads", []) if u["platform"] == "youtube"}
         deep = upload_youtube.analytics(list(ids))
@@ -76,7 +98,7 @@ def collect():
                                                        "diagnose": upload_youtube.diagnose(list(ids))})
         for vid, st in upload_youtube.stats(list(ids)).items():
             d, m, s = ids[vid]
-            rows.append(dict(collected_at=now, platform="youtube", video_id=vid, **_context(d, m, s),
+            rows.append(dict(collected_at=now, platform="youtube", video_id=vid, **_context(d, m, s, labels),
                              **{"shares": 0, **st, **deep.get(vid, {})}))
     if upload_tiktok.configured():
         by_hook = {s.get("hook"): (d, m, s) for d, m, s in items}
@@ -85,7 +107,7 @@ def collect():
             if not match:
                 continue
             d, m, s = match
-            rows.append(dict(collected_at=now, platform="tiktok", video_id=vid, **_context(d, m, s),
+            rows.append(dict(collected_at=now, platform="tiktok", video_id=vid, **_context(d, m, s, labels),
                              views=st["views"], likes=st["likes"], comments=st["comments"], shares=st.get("shares", 0)))
     if rows:
         _ensure_header()

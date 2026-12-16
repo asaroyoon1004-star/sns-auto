@@ -435,5 +435,12 @@
       }
     ],
     "min_gap_min": 60
-  }
+  },
+  "decisions": {
+    "enabled": false,
+    "model": null,
+    "min_probability": 0.7,
+    "timeout_ms": 8000
+  },
+  "decisions_note": "GitHub Copilot decision models (public preview 2026-12-12). Only labels hook types of scripts without hook_type for the analytics tables (sns/hook_label.py). Needs COPILOT_GITHUB_TOKEN (fine-grained PAT with Copilot Requests) and pip install microsoft-copilot-sdk. Off until the comparison in sns/decide_eval.py is checked. 2026-12-16"
 }
