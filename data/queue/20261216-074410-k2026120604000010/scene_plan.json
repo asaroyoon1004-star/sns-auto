@@ -1,0 +1,136 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "10年使っていない口座、休眠預金になることがあります。",
+   "caption": "10年使っていない口座、休眠預金になることがあります。",
+   "key_message": "10年使っていない口座、休眠預金になることがあります",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "10年"
+   ],
+   "transition": "cut",
+   "source": "根拠: 金融庁・預金保険機構（2009年1月1日以降の取引から10年以上異動がない預金等が休眠預金等。休眠後も取扱金融機関で引き出し可能）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.711
+  },
+  {
+   "index": 1,
+   "role": "example",
+   "narration": "2009年以降に取引があり、10年以上動きがない預金が対象です。",
+   "caption": "2009年以降に取引があり、10年以上動きがない預金が対象です。",
+   "key_message": "10年以上動きがない",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "休眠預金",
+    "rows": [
+     {
+      "label": "10年以上動きがない",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [
+    "2009年",
+    "10年"
+   ],
+   "transition": "cut",
+   "source": "根拠: 金融庁・預金保険機構（2009年1月1日以降の取引から10年以上異動がない預金等が休眠預金等。休眠後も取扱金融機関で引き出し可能）。",
+   "caveat": "",
+   "start": 3.711,
+   "duration": 4.645
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "休眠預金になっても、銀行で手続きすれば引き出せます。",
+   "caption": "休眠預金になっても、銀行で手続きすれば引き出せます。",
+   "key_message": "手続きで引き出せる",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "休眠預金",
+    "rows": [
+     {
+      "label": "手続きで引き出せる",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 金融庁・預金保険機構（2009年1月1日以降の取引から10年以上異動がない預金等が休眠預金等。休眠後も取扱金融機関で引き出し可能）。",
+   "caveat": "",
+   "start": 8.356,
+   "duration": 3.669
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "使わない口座は、残高を移して解約しておくと安心です。",
+   "caption": "使わない口座は、残高を移して解約しておくと安心です。",
+   "key_message": "使わない口座は解約",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "休眠預金",
+    "rows": [
+     {
+      "label": "使わない口座は解約",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 金融庁・預金保険機構（2009年1月1日以降の取引から10年以上異動がない預金等が休眠預金等。休眠後も取扱金融機関で引き出し可能）。",
+   "caveat": "",
+   "start": 12.025,
+   "duration": 3.933
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、長く使っていない口座は、今のうちに整理してください。",
+   "caption": "だから、長く使っていない口座は、今のうちに整理してください。",
+   "key_message": "だから、長く使っていない口座は、今のうちに整理してください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 金融庁・預金保険機構（2009年1月1日以降の取引から10年以上異動がない預金等が休眠預金等。休眠後も取扱金融機関で引き出し可能）。",
+   "caveat": "",
+   "start": 15.958,
+   "duration": 4.221
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "通帳を見て保存。フォローで、毎日お金の話。",
+   "caption": "通帳を見て保存。フォローで、毎日お金の話。",
+   "key_message": "通帳を見て保存。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 金融庁・預金保険機構（2009年1月1日以降の取引から10年以上異動がない預金等が休眠預金等。休眠後も取扱金融機関で引き出し可能）。",
+   "caveat": "",
+   "start": 20.179,
+   "duration": 4.256
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
