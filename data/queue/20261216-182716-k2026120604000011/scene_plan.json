@@ -1,0 +1,134 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "ボーナスは、使う前に貯金する額を決めてください。",
+   "caption": "ボーナスは、使う前に貯金する額を決めてください。",
+   "key_message": "ボーナスは、使う前に貯金する額を決めてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（先取り）。仮定: 手取り30万円の半分=15万円の例。割合は意見で、人による。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.298
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "入ってから考えると、少しずつ使って残りません。",
+   "caption": "入ってから考えると、少しずつ使って残りません。",
+   "key_message": "後から考えると残らない",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ボーナスの使い方",
+    "rows": [
+     {
+      "label": "後から考えると残らない",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（先取り）。仮定: 手取り30万円の半分=15万円の例。割合は意見で、人による。",
+   "caveat": "",
+   "start": 3.298,
+   "duration": 3.279
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "振り込まれた日に、決めた額を貯金口座へ移します。",
+   "caption": "振り込まれた日に、決めた額を貯金口座へ移します。",
+   "key_message": "振込日に移す",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ボーナスの使い方",
+    "rows": [
+     {
+      "label": "振込日に移す",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（先取り）。仮定: 手取り30万円の半分=15万円の例。割合は意見で、人による。",
+   "caveat": "",
+   "start": 6.577,
+   "duration": 3.367
+  },
+  {
+   "index": 3,
+   "role": "example",
+   "narration": "仮に手取り30万円の半分なら、15万円を先に移します。",
+   "caption": "仮に手取り30万円の半分なら、15万円を先に移します。",
+   "key_message": "半分なら15万円",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ボーナスの使い方",
+    "rows": [
+     {
+      "label": "半分なら15万円",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [
+    "30万円",
+    "15万円"
+   ],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（先取り）。仮定: 手取り30万円の半分=15万円の例。割合は意見で、人による。",
+   "caveat": "",
+   "start": 9.944,
+   "duration": 4.338
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、使い道より先に、残す分を口座へ移してください。",
+   "caption": "だから、使い道より先に、残す分を口座へ移してください。",
+   "key_message": "だから、使い道より先に、残す分を口座へ移してください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（先取り）。仮定: 手取り30万円の半分=15万円の例。割合は意見で、人による。",
+   "caveat": "",
+   "start": 14.282,
+   "duration": 4.259
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して見返してね。フォローで、毎日お金の話。",
+   "caption": "保存して見返してね。フォローで、毎日お金の話。",
+   "key_message": "保存して見返してね。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 家計管理の一般的な方法（先取り）。仮定: 手取り30万円の半分=15万円の例。割合は意見で、人による。",
+   "caveat": "",
+   "start": 18.541,
+   "duration": 4.25
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
