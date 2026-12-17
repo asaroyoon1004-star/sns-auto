@@ -446,7 +446,7 @@ def refill_stock(cfg, target=24, top_hooks=None):
 
 
 def next_stock(cfg, category=None):
-    """Take one script from the stock: the requested category first, skipping topics on cooldown."""
+    """Take one script from the stock: priority scripts first, then the requested category, skipping topics on cooldown."""
     stock = read_json(STOCK, [])
     if not stock:
         return None
@@ -454,7 +454,9 @@ def next_stock(cfg, category=None):
     ok = [x for x in stock if not validate(x, cfg) and not topic_families(cfg, script_text(x)) & blocked]
     if not ok:
         return None
-    pick = next((x for x in ok if x["category"] == category), ok[0])
+    # scripts marked priority (a format being trialled) go out before the rest of the stock
+    pool = [x for x in ok if x.get("priority")] or ok
+    pick = next((x for x in pool if x["category"] == category), pool[0])
     write_json(STOCK, [x for x in stock if x["id"] != pick["id"]])
     if pick.get("affiliate") not in live_affiliates(cfg):
         pick["affiliate"] = None
