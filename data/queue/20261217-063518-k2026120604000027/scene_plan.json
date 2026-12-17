@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "じゃがいもの緑の皮、そのまま食べないでください。",
+   "caption": "じゃがいもの緑の皮、そのまま食べないでください。",
+   "key_message": "じゃがいもの緑の皮、そのまま食べないでください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（芽や光が当たって緑色になった部分にソラニン・チャコニンが多い。吐き気・腹痛など。芽は根元から、緑の部分は皮を厚くむく）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.138
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "芽や緑色の皮には、天然の毒素が多く含まれます。",
+   "caption": "芽や緑色の皮には、天然の毒素が多く含まれます。",
+   "key_message": "芽と緑の皮に毒素",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "じゃがいもの下処理",
+    "rows": [
+     {
+      "label": "芽と緑の皮に毒素",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（芽や光が当たって緑色になった部分にソラニン・チャコニンが多い。吐き気・腹痛など。芽は根元から、緑の部分は皮を厚くむく）。",
+   "caveat": "",
+   "start": 3.138,
+   "duration": 3.766
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "食べると、吐き気や腹痛が起こることがあります。",
+   "caption": "食べると、吐き気や腹痛が起こることがあります。",
+   "key_message": "吐き気や腹痛",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "じゃがいもの下処理",
+    "rows": [
+     {
+      "label": "吐き気や腹痛",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（芽や光が当たって緑色になった部分にソラニン・チャコニンが多い。吐き気・腹痛など。芽は根元から、緑の部分は皮を厚くむく）。",
+   "caveat": "",
+   "start": 6.904,
+   "duration": 2.987
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "芽は根元から、緑の部分は皮を厚くむいて取り除きます。",
+   "caption": "芽は根元から、緑の部分は皮を厚くむいて取り除きます。",
+   "key_message": "厚くむいて取る",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "じゃがいもの下処理",
+    "rows": [
+     {
+      "label": "厚くむいて取る",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（芽や光が当たって緑色になった部分にソラニン・チャコニンが多い。吐き気・腹痛など。芽は根元から、緑の部分は皮を厚くむく）。",
+   "caveat": "",
+   "start": 9.891,
+   "duration": 3.905
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、緑の皮と芽は、調理の前に取ってください。",
+   "caption": "だから、緑の皮と芽は、調理の前に取ってください。",
+   "key_message": "だから、緑の皮と芽は、調理の前に取ってください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（芽や光が当たって緑色になった部分にソラニン・チャコニンが多い。吐き気・腹痛など。芽は根元から、緑の部分は皮を厚くむく）。",
+   "caveat": "",
+   "start": 13.796,
+   "duration": 3.735
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して家族にも。フォローで、毎日お金の話。",
+   "caption": "保存して家族にも。フォローで、毎日お金の話。",
+   "key_message": "保存して家族にも。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（芽や光が当たって緑色になった部分にソラニン・チャコニンが多い。吐き気・腹痛など。芽は根元から、緑の部分は皮を厚くむく）。",
+   "caveat": "",
+   "start": 17.531,
+   "duration": 4.268
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
