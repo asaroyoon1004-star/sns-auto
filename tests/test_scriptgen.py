@@ -242,6 +242,22 @@ class ShortFormatTests(unittest.TestCase):
                 self.assertEqual(json.loads(stock.read_text(encoding="utf-8")), [])
 
 
+    def test_priority_stock_goes_first(self):
+        import tempfile
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as t:
+            stock = Path(t) / "stock.json"
+            base = dict(GOOD[1], source="claude-hand", affiliate=None)
+            items = [dict(base, id="old", category="fixed_cost"),
+                     dict(base, id="r1", category="scam_guard", priority=True),
+                     dict(base, id="r2", category="cashless", priority=True)]
+            stock.write_text(json.dumps(items, ensure_ascii=False), encoding="utf-8")
+            with mock.patch.object(g, "STOCK", stock), mock.patch.object(g, "validate", lambda s, c: []), \
+                    mock.patch.object(g, "recent_families", lambda c: set()):
+                self.assertEqual(g.next_stock(CFG, "fixed_cost")["id"], "r1")
+                self.assertEqual(g.next_stock(CFG, "cashless")["id"], "r2")
+                self.assertEqual(g.next_stock(CFG, "cashless")["id"], "old")
+
 class TopicGuideTest(unittest.TestCase):
     def test_focus_and_avoid_in_prompt_text(self):
         cfg = {"categories": {"x": {"label": "X", "focus": "伸びた話", "avoid": "伸びない話"}, "y": {"label": "Y"}}}
