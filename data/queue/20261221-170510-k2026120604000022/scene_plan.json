@@ -1,0 +1,137 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "ためたポイントも、期限が来ると0円になります。",
+   "caption": "ためたポイントも、期限が来ると0円になります。",
+   "key_message": "ためたポイントも、期限が来ると0円になります",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "0円"
+   ],
+   "transition": "cut",
+   "source": "根拠: 各ポイントサービスの規約（有効期限・最終利用からの期間で失効）。『1年』は例。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.127
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "多くのポイントには、有効期限があります。",
+   "caption": "多くのポイントには、有効期限があります。",
+   "key_message": "有効期限がある",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ポイントの期限",
+    "rows": [
+     {
+      "label": "有効期限がある",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 各ポイントサービスの規約（有効期限・最終利用からの期間で失効）。『1年』は例。",
+   "caveat": "",
+   "start": 3.127,
+   "duration": 2.854
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "最後に使ってから1年など、条件で消えるものもあります。",
+   "caption": "最後に使ってから1年など、条件で消えるものもあります。",
+   "key_message": "使わないと消える",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ポイントの期限",
+    "rows": [
+     {
+      "label": "使わないと消える",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [
+    "1年"
+   ],
+   "transition": "cut",
+   "source": "根拠: 各ポイントサービスの規約（有効期限・最終利用からの期間で失効）。『1年』は例。",
+   "caveat": "",
+   "start": 5.981,
+   "duration": 3.796
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "アプリで期限と残高を、月に1回だけ確認します。",
+   "caption": "アプリで期限と残高を、月に1回だけ確認します。",
+   "key_message": "月1回確認",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ポイントの期限",
+    "rows": [
+     {
+      "label": "月1回確認",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [
+    "1"
+   ],
+   "transition": "cut",
+   "source": "根拠: 各ポイントサービスの規約（有効期限・最終利用からの期間で失効）。『1年』は例。",
+   "caveat": "",
+   "start": 9.777,
+   "duration": 3.642
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、期限が近いポイントは、ほかより先に使ってください。",
+   "caption": "だから、期限が近いポイントは、ほかより先に使ってください。",
+   "key_message": "だから、期限が近いポイントは、ほかより先に使ってください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 各ポイントサービスの規約（有効期限・最終利用からの期間で失効）。『1年』は例。",
+   "caveat": "",
+   "start": 13.419,
+   "duration": 4.109
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "今すぐ確認して保存。フォローで、毎日お金の話。",
+   "caption": "今すぐ確認して保存。フォローで、毎日お金の話。",
+   "key_message": "今すぐ確認して保存。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 各ポイントサービスの規約（有効期限・最終利用からの期間で失効）。『1年』は例。",
+   "caveat": "",
+   "start": 17.528,
+   "duration": 4.561
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
