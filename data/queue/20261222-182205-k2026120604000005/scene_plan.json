@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "病院までの電車代、医療費に入れないと損です。",
+   "caption": "病院までの電車代、医療費に入れないと損です。",
+   "key_message": "病院までの電車代、医療費に入れないと損です",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.1122（通院のための電車・バス代は対象、自家用車のガソリン代・駐車場代は対象外）。交通費は領収書が出ないため、日付・区間・金額の記録で可（国税庁の明細書の記載例）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.32
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "通院の電車やバスの代金は、医療費控除に含められます。",
+   "caption": "通院の電車やバスの代金は、医療費控除に含められます。",
+   "key_message": "電車とバスは対象",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "通院の交通費",
+    "rows": [
+     {
+      "label": "電車とバスは対象",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.1122（通院のための電車・バス代は対象、自家用車のガソリン代・駐車場代は対象外）。交通費は領収書が出ないため、日付・区間・金額の記録で可（国税庁の明細書の記載例）。",
+   "caveat": "",
+   "start": 3.32,
+   "duration": 3.899
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "領収書がなくても、日付と金額の記録で足ります。",
+   "caption": "領収書がなくても、日付と金額の記録で足ります。",
+   "key_message": "日付と金額を記録",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "通院の交通費",
+    "rows": [
+     {
+      "label": "日付と金額を記録",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.1122（通院のための電車・バス代は対象、自家用車のガソリン代・駐車場代は対象外）。交通費は領収書が出ないため、日付・区間・金額の記録で可（国税庁の明細書の記載例）。",
+   "caveat": "",
+   "start": 7.219,
+   "duration": 3.484
+  },
+  {
+   "index": 3,
+   "role": "caveat",
+   "narration": "ただし、車のガソリン代や駐車場代は対象外です。",
+   "caption": "ただし、車のガソリン代や駐車場代は対象外です。",
+   "key_message": "ガソリン代は対象外",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "通院の交通費",
+    "rows": [
+     {
+      "label": "ガソリン代は対象外",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.1122（通院のための電車・バス代は対象、自家用車のガソリン代・駐車場代は対象外）。交通費は領収書が出ないため、日付・区間・金額の記録で可（国税庁の明細書の記載例）。",
+   "caveat": "ただし、車のガソリン代や駐車場代は対象外です。",
+   "start": 10.703,
+   "duration": 3.664
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、通院の電車代も、医療費の合計に入れてください。",
+   "caption": "だから、通院の電車代も、医療費の合計に入れてください。",
+   "key_message": "だから、通院の電車代も、医療費の合計に入れてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.1122（通院のための電車・バス代は対象、自家用車のガソリン代・駐車場代は対象外）。交通費は領収書が出ないため、日付・区間・金額の記録で可（国税庁の明細書の記載例）。",
+   "caveat": "",
+   "start": 14.367,
+   "duration": 4.195
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して家族と確認を。フォローで、毎日お金の話。",
+   "caption": "保存して家族と確認を。フォローで、毎日お金の話。",
+   "key_message": "保存して家族と確認を。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.1122（通院のための電車・バス代は対象、自家用車のガソリン代・駐車場代は対象外）。交通費は領収書が出ないため、日付・区間・金額の記録で可（国税庁の明細書の記載例）。",
+   "caveat": "",
+   "start": 18.562,
+   "duration": 4.668
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
