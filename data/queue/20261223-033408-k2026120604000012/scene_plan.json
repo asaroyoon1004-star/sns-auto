@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "電気代が安くなると言われても、検針票は見せないでください。",
+   "caption": "電気代が安くなると言われても、検針票は見せないでください。",
+   "key_message": "電気代が安くなると言われても、検針票は見せないでください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国民生活センター（検針票の供給地点特定番号などを伝えたことで、意図しない契約先変更が起きた相談事例）。事実: 検針票に切替に使う番号が載っている。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.983
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "検針票には、契約の切り替えに使う番号が書いてあります。",
+   "caption": "検針票には、契約の切り替えに使う番号が書いてあります。",
+   "key_message": "検針票に切替の番号",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "電気の勧誘",
+    "rows": [
+     {
+      "label": "検針票に切替の番号",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国民生活センター（検針票の供給地点特定番号などを伝えたことで、意図しない契約先変更が起きた相談事例）。事実: 検針票に切替に使う番号が載っている。",
+   "caveat": "",
+   "start": 3.983,
+   "duration": 3.957
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "見せただけで、知らないうちに契約を変えられた相談があります。",
+   "caption": "見せただけで、知らないうちに契約を変えられた相談があります。",
+   "key_message": "勝手に変えられた相談",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "電気の勧誘",
+    "rows": [
+     {
+      "label": "勝手に変えられた相談",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国民生活センター（検針票の供給地点特定番号などを伝えたことで、意図しない契約先変更が起きた相談事例）。事実: 検針票に切替に使う番号が載っている。",
+   "caveat": "",
+   "start": 7.94,
+   "duration": 3.911
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "切り替えるなら、自分で電力会社を選んで申し込みます。",
+   "caption": "切り替えるなら、自分で電力会社を選んで申し込みます。",
+   "key_message": "自分で選んで申し込む",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "電気の勧誘",
+    "rows": [
+     {
+      "label": "自分で選んで申し込む",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国民生活センター（検針票の供給地点特定番号などを伝えたことで、意図しない契約先変更が起きた相談事例）。事実: 検針票に切替に使う番号が載っている。",
+   "caveat": "",
+   "start": 11.851,
+   "duration": 3.66
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、突然の勧誘には、検針票を渡さずに断ってください。",
+   "caption": "だから、突然の勧誘には、検針票を渡さずに断ってください。",
+   "key_message": "だから、突然の勧誘には、検針票を渡さずに断ってください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国民生活センター（検針票の供給地点特定番号などを伝えたことで、意図しない契約先変更が起きた相談事例）。事実: 検針票に切替に使う番号が載っている。",
+   "caveat": "",
+   "start": 15.511,
+   "duration": 4.556
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "家族にも共有を。フォローで、毎日お金の話。",
+   "caption": "家族にも共有を。フォローで、毎日お金の話。",
+   "key_message": "家族にも共有を。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国民生活センター（検針票の供給地点特定番号などを伝えたことで、意図しない契約先変更が起きた相談事例）。事実: 検針票に切替に使う番号が載っている。",
+   "caveat": "",
+   "start": 20.067,
+   "duration": 4.303
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
