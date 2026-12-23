@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "冷凍した肉、台所に出しっぱなしで解凍しないで。",
+   "caption": "冷凍した肉、台所に出しっぱなしで解凍しないで。",
+   "key_message": "冷凍した肉、台所に出しっぱなしで解凍しないで",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省『家庭でできる食中毒予防の6つのポイント』（解凍は冷蔵庫や電子レンジで、室温での解凍は避ける）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.462
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "常温に置くと、表面から菌が増えやすい温度になります。",
+   "caption": "常温に置くと、表面から菌が増えやすい温度になります。",
+   "key_message": "常温は菌が増える",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "肉の解凍",
+    "rows": [
+     {
+      "label": "常温は菌が増える",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省『家庭でできる食中毒予防の6つのポイント』（解凍は冷蔵庫や電子レンジで、室温での解凍は避ける）。",
+   "caveat": "",
+   "start": 3.462,
+   "duration": 3.686
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "解凍は、冷蔵庫か電子レンジの解凍機能を使います。",
+   "caption": "解凍は、冷蔵庫か電子レンジの解凍機能を使います。",
+   "key_message": "冷蔵庫かレンジで",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "肉の解凍",
+    "rows": [
+     {
+      "label": "冷蔵庫かレンジで",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省『家庭でできる食中毒予防の6つのポイント』（解凍は冷蔵庫や電子レンジで、室温での解凍は避ける）。",
+   "caveat": "",
+   "start": 7.148,
+   "duration": 3.694
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "冷蔵庫なら、前の晩に移しておくと間に合います。",
+   "caption": "冷蔵庫なら、前の晩に移しておくと間に合います。",
+   "key_message": "前の晩に移す",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "肉の解凍",
+    "rows": [
+     {
+      "label": "前の晩に移す",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省『家庭でできる食中毒予防の6つのポイント』（解凍は冷蔵庫や電子レンジで、室温での解凍は避ける）。",
+   "caveat": "",
+   "start": 10.842,
+   "duration": 3.408
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、肉の解凍は、常温ではなく冷蔵庫でしてください。",
+   "caption": "だから、肉の解凍は、常温ではなく冷蔵庫でしてください。",
+   "key_message": "だから、肉の解凍は、常温ではなく冷蔵庫でしてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省『家庭でできる食中毒予防の6つのポイント』（解凍は冷蔵庫や電子レンジで、室温での解凍は避ける）。",
+   "caveat": "",
+   "start": 14.25,
+   "duration": 4.155
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して見返してね。フォローで、毎日お金の話。",
+   "caption": "保存して見返してね。フォローで、毎日お金の話。",
+   "key_message": "保存して見返してね。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省『家庭でできる食中毒予防の6つのポイント』（解凍は冷蔵庫や電子レンジで、室温での解凍は避ける）。",
+   "caveat": "",
+   "start": 18.405,
+   "duration": 4.25
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
