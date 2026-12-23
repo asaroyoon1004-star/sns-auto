@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "電力会社を変えても電気の質は同じ、なのに料金は変わります。",
+   "caption": "電力会社を変えても電気の質は同じ、なのに料金は変わります。",
+   "key_message": "電力会社を変えても電気の質は同じ、なのに料金は変わります",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（契約先を変えても送配電網は同じで、電気の品質・停電のしやすさは変わらない。原則として工事は不要、スマートメーター未設置なら交換するが費用は原則不要）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 4.326
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "電気を届ける送電線は、どの会社と契約しても同じです。",
+   "caption": "電気を届ける送電線は、どの会社と契約しても同じです。",
+   "key_message": "送電線は同じ",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "電気の切り替え",
+    "rows": [
+     {
+      "label": "送電線は同じ",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（契約先を変えても送配電網は同じで、電気の品質・停電のしやすさは変わらない。原則として工事は不要、スマートメーター未設置なら交換するが費用は原則不要）。",
+   "caveat": "",
+   "start": 4.326,
+   "duration": 3.984
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "多くは、ネットで申し込むだけで工事はいりません。",
+   "caption": "多くは、ネットで申し込むだけで工事はいりません。",
+   "key_message": "多くは工事なし",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "電気の切り替え",
+    "rows": [
+     {
+      "label": "多くは工事なし",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（契約先を変えても送配電網は同じで、電気の品質・停電のしやすさは変わらない。原則として工事は不要、スマートメーター未設置なら交換するが費用は原則不要）。",
+   "caveat": "",
+   "start": 8.31,
+   "duration": 3.157
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "比べるときは、検針票の使用量で月の料金を出します。",
+   "caption": "比べるときは、検針票の使用量で月の料金を出します。",
+   "key_message": "使用量で料金を比べる",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "電気の切り替え",
+    "rows": [
+     {
+      "label": "使用量で料金を比べる",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（契約先を変えても送配電網は同じで、電気の品質・停電のしやすさは変わらない。原則として工事は不要、スマートメーター未設置なら交換するが費用は原則不要）。",
+   "caveat": "",
+   "start": 11.467,
+   "duration": 3.876
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、停電の心配はせず、料金だけを見比べてください。",
+   "caption": "だから、停電の心配はせず、料金だけを見比べてください。",
+   "key_message": "だから、停電の心配はせず、料金だけを見比べてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（契約先を変えても送配電網は同じで、電気の品質・停電のしやすさは変わらない。原則として工事は不要、スマートメーター未設置なら交換するが費用は原則不要）。",
+   "caveat": "",
+   "start": 15.343,
+   "duration": 4.285
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して比べてみて。フォローで、毎日お金の話。",
+   "caption": "保存して比べてみて。フォローで、毎日お金の話。",
+   "key_message": "保存して比べてみて。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（契約先を変えても送配電網は同じで、電気の品質・停電のしやすさは変わらない。原則として工事は不要、スマートメーター未設置なら交換するが費用は原則不要）。",
+   "caveat": "",
+   "start": 19.628,
+   "duration": 4.265
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
