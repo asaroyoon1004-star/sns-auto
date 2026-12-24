@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "お弁当、温かいままふたをするのはやめてください。",
+   "caption": "お弁当、温かいままふたをするのはやめてください。",
+   "key_message": "お弁当、温かいままふたをするのはやめてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（ご飯やおかずは十分に冷ましてからふたをする。作り置きは食べる前に再加熱）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.256
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "温かいままだと、中に湿気がこもって菌が増えやすくなります。",
+   "caption": "温かいままだと、中に湿気がこもって菌が増えやすくなります。",
+   "key_message": "温かいと菌が増える",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "お弁当の詰め方",
+    "rows": [
+     {
+      "label": "温かいと菌が増える",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（ご飯やおかずは十分に冷ましてからふたをする。作り置きは食べる前に再加熱）。",
+   "caveat": "",
+   "start": 3.256,
+   "duration": 3.942
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "前の晩のおかずは、朝もう一度加熱してから使います。",
+   "caption": "前の晩のおかずは、朝もう一度加熱してから使います。",
+   "key_message": "前の晩の分は再加熱",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "お弁当の詰め方",
+    "rows": [
+     {
+      "label": "前の晩の分は再加熱",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（ご飯やおかずは十分に冷ましてからふたをする。作り置きは食べる前に再加熱）。",
+   "caveat": "",
+   "start": 7.198,
+   "duration": 3.603
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "しっかり冷ましてから、ふたを閉めます。",
+   "caption": "しっかり冷ましてから、ふたを閉めます。",
+   "key_message": "冷ましてから閉める",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "お弁当の詰め方",
+    "rows": [
+     {
+      "label": "冷ましてから閉める",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（ご飯やおかずは十分に冷ましてからふたをする。作り置きは食べる前に再加熱）。",
+   "caveat": "",
+   "start": 10.801,
+   "duration": 2.425
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、お弁当は冷めたのを確かめてから閉じてください。",
+   "caption": "だから、お弁当は冷めたのを確かめてから閉じてください。",
+   "key_message": "だから、お弁当は冷めたのを確かめてから閉じてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（ご飯やおかずは十分に冷ましてからふたをする。作り置きは食べる前に再加熱）。",
+   "caveat": "",
+   "start": 13.226,
+   "duration": 3.458
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して家族にも。フォローで、毎日お金の話。",
+   "caption": "保存して家族にも。フォローで、毎日お金の話。",
+   "key_message": "保存して家族にも。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 農林水産省（ご飯やおかずは十分に冷ましてからふたをする。作り置きは食べる前に再加熱）。",
+   "caveat": "",
+   "start": 16.684,
+   "duration": 4.268
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
