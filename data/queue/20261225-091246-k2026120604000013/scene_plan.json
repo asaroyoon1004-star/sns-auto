@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "未納料金があるというSMS、書かれた番号に電話しないで。",
+   "caption": "未納料金があるというSMS、書かれた番号に電話しないで。",
+   "key_message": "未納料金があるというSMS、書かれた番号に電話しないで",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 消費者庁・国民生活センター（未納料金・有料サイト利用料を名目にした架空請求のSMS。記載の番号に連絡しない）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 4.166
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "通信会社や有料サイトを名乗る、架空の請求が届きます。",
+   "caption": "通信会社や有料サイトを名乗る、架空の請求が届きます。",
+   "key_message": "名乗る相手は偽物",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "未納料金のSMS",
+    "rows": [
+     {
+      "label": "名乗る相手は偽物",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 消費者庁・国民生活センター（未納料金・有料サイト利用料を名目にした架空請求のSMS。記載の番号に連絡しない）。",
+   "caveat": "",
+   "start": 4.166,
+   "duration": 3.993
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "電話すると、裁判や延滞金を持ち出して支払いを迫られます。",
+   "caption": "電話すると、裁判や延滞金を持ち出して支払いを迫られます。",
+   "key_message": "電話すると迫られる",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "未納料金のSMS",
+    "rows": [
+     {
+      "label": "電話すると迫られる",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 消費者庁・国民生活センター（未納料金・有料サイト利用料を名目にした架空請求のSMS。記載の番号に連絡しない）。",
+   "caveat": "",
+   "start": 8.159,
+   "duration": 4.128
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "本当の請求かは、公式アプリや手元の請求書で確かめます。",
+   "caption": "本当の請求かは、公式アプリや手元の請求書で確かめます。",
+   "key_message": "公式アプリで確かめる",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "未納料金のSMS",
+    "rows": [
+     {
+      "label": "公式アプリで確かめる",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 消費者庁・国民生活センター（未納料金・有料サイト利用料を名目にした架空請求のSMS。記載の番号に連絡しない）。",
+   "caveat": "",
+   "start": 12.287,
+   "duration": 4.141
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、SMSの番号ではなく、公式の窓口で確かめてください。",
+   "caption": "だから、SMSの番号ではなく、公式の窓口で確かめてください。",
+   "key_message": "だから、SMSの番号ではなく、公式の窓口で確かめてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 消費者庁・国民生活センター（未納料金・有料サイト利用料を名目にした架空請求のSMS。記載の番号に連絡しない）。",
+   "caveat": "",
+   "start": 16.428,
+   "duration": 4.847
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "家族にも共有を。フォローで、毎日お金の話。",
+   "caption": "家族にも共有を。フォローで、毎日お金の話。",
+   "key_message": "家族にも共有を。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 消費者庁・国民生活センター（未納料金・有料サイト利用料を名目にした架空請求のSMS。記載の番号に連絡しない）。",
+   "caveat": "",
+   "start": 21.275,
+   "duration": 4.303
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
