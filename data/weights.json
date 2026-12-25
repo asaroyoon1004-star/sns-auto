@@ -1,9 +1,9 @@
 {
-  "fixed_cost": 0.78,
-  "cashless": 0.761,
-  "tax_system": 1.24,
-  "saving_habit": 1.35,
-  "invest_basic": 0.715,
-  "scam_guard": 0.866,
-  "food_daily": 1.115
+  "fixed_cost": 0.811,
+  "cashless": 0.751,
+  "tax_system": 1.23,
+  "saving_habit": 1.332,
+  "invest_basic": 0.706,
+  "scam_guard": 0.904,
+  "food_daily": 1.127
 }
