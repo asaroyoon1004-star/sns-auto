@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "ノロにアルコール消毒、実は効きにくいです。",
+   "caption": "ノロにアルコール消毒、実は効きにくいです。",
+   "key_message": "ノロにアルコール消毒、実は効きにくいです",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 ノロウイルスQ&A（アルコールは十分な効果がない、石けんと流水の手洗い、嘔吐物の処理は次亜塩素酸ナトリウム）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 2.893
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "ノロウイルスは、アルコールに強いウイルスです。",
+   "caption": "ノロウイルスは、アルコールに強いウイルスです。",
+   "key_message": "アルコールに強い",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ノロ対策",
+    "rows": [
+     {
+      "label": "アルコールに強い",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 ノロウイルスQ&A（アルコールは十分な効果がない、石けんと流水の手洗い、嘔吐物の処理は次亜塩素酸ナトリウム）。",
+   "caveat": "",
+   "start": 2.893,
+   "duration": 2.743
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "手は石けんでよく洗い、流水で流すのが基本です。",
+   "caption": "手は石けんでよく洗い、流水で流すのが基本です。",
+   "key_message": "石けんと流水",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ノロ対策",
+    "rows": [
+     {
+      "label": "石けんと流水",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 ノロウイルスQ&A（アルコールは十分な効果がない、石けんと流水の手洗い、嘔吐物の処理は次亜塩素酸ナトリウム）。",
+   "caveat": "",
+   "start": 5.636,
+   "duration": 3.319
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "吐いた物の片付けには、薄めた塩素系の漂白剤を使います。",
+   "caption": "吐いた物の片付けには、薄めた塩素系の漂白剤を使います。",
+   "key_message": "片付けは塩素系",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ノロ対策",
+    "rows": [
+     {
+      "label": "片付けは塩素系",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 ノロウイルスQ&A（アルコールは十分な効果がない、石けんと流水の手洗い、嘔吐物の処理は次亜塩素酸ナトリウム）。",
+   "caveat": "",
+   "start": 8.955,
+   "duration": 4.041
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、冬は消毒より先に、石けんで手を洗うこと。",
+   "caption": "だから、冬は消毒より先に、石けんで手を洗うこと。",
+   "key_message": "だから、冬は消毒より先に、石けんで手を洗うこと",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 ノロウイルスQ&A（アルコールは十分な効果がない、石けんと流水の手洗い、嘔吐物の処理は次亜塩素酸ナトリウム）。",
+   "caveat": "",
+   "start": 12.996,
+   "duration": 3.875
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して家族にも。フォローで、毎日お金の話。",
+   "caption": "保存して家族にも。フォローで、毎日お金の話。",
+   "key_message": "保存して家族にも。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚生労働省 ノロウイルスQ&A（アルコールは十分な効果がない、石けんと流水の手洗い、嘔吐物の処理は次亜塩素酸ナトリウム）。",
+   "caveat": "",
+   "start": 16.871,
+   "duration": 4.269
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
