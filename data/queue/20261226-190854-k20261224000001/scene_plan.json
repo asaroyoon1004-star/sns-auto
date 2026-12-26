@@ -1,0 +1,142 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "税金を取り戻す申告、3月を待たずに1月から出せます。",
+   "caption": "税金を取り戻す申告、3月を待たずに1月から出せます。",
+   "key_message": "税金を取り戻す申告、3月を待たずに1月から出せます",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "3",
+    "1"
+   ],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.2030 還付申告。事実: 還付申告は確定申告期間と関係なく、翌年1月1日から5年間提出できる。確定申告が必要な人（納税になる人）は2月16日〜3月15日。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 4.065
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "医療費控除などで税金が戻る人は、還付申告になります。",
+   "caption": "医療費控除などで税金が戻る人は、還付申告になります。",
+   "key_message": "税金が戻る人の申告",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "還付申告",
+    "rows": [
+     {
+      "label": "税金が戻る人の申告",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.2030 還付申告。事実: 還付申告は確定申告期間と関係なく、翌年1月1日から5年間提出できる。確定申告が必要な人（納税になる人）は2月16日〜3月15日。",
+   "caveat": "",
+   "start": 4.065,
+   "duration": 4.014
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "還付申告は、翌年の1月1日から出せます。",
+   "caption": "還付申告は、翌年の1月1日から出せます。",
+   "key_message": "1月1日から出せる",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "還付申告",
+    "rows": [
+     {
+      "label": "1月1日から出せる",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [
+    "1",
+    "1日"
+   ],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.2030 還付申告。事実: 還付申告は確定申告期間と関係なく、翌年1月1日から5年間提出できる。確定申告が必要な人（納税になる人）は2月16日〜3月15日。",
+   "caveat": "",
+   "start": 8.079,
+   "duration": 3.367
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "2月や3月の混む時期を待つ必要はありません。",
+   "caption": "2月や3月の混む時期を待つ必要はありません。",
+   "key_message": "混む時期を待たない",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "還付申告",
+    "rows": [
+     {
+      "label": "混む時期を待たない",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [
+    "2",
+    "3"
+   ],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.2030 還付申告。事実: 還付申告は確定申告期間と関係なく、翌年1月1日から5年間提出できる。確定申告が必要な人（納税になる人）は2月16日〜3月15日。",
+   "caveat": "",
+   "start": 11.446,
+   "duration": 2.888
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、領収書がそろったら、1月中に出すこと。",
+   "caption": "だから、領収書がそろったら、1月中に出すこと。",
+   "key_message": "だから、領収書がそろったら、1月中に出すこと",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "1"
+   ],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.2030 還付申告。事実: 還付申告は確定申告期間と関係なく、翌年1月1日から5年間提出できる。確定申告が必要な人（納税になる人）は2月16日〜3月15日。",
+   "caveat": "",
+   "start": 14.334,
+   "duration": 3.718
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して見返してね。フォローで、毎日お金の話。",
+   "caption": "保存して見返してね。フォローで、毎日お金の話。",
+   "key_message": "保存して見返してね。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 国税庁 No.2030 還付申告。事実: 還付申告は確定申告期間と関係なく、翌年1月1日から5年間提出できる。確定申告が必要な人（納税になる人）は2月16日〜3月15日。",
+   "caveat": "",
+   "start": 18.052,
+   "duration": 4.251
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
