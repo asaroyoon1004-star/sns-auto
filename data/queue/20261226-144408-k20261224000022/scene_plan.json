@@ -1,0 +1,141 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "お餅がのどに詰まる事故、1月に一番多いです。",
+   "caption": "お餅がのどに詰まる事故、1月に一番多いです。",
+   "key_message": "お餅がのどに詰まる事故、1月に一番多いです",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "1"
+   ],
+   "transition": "cut",
+   "source": "根拠: 東京消防庁（令和3〜7年の5年間で328人搬送、1月129人・12月44人、約9割以上が65歳以上。予防: 小さく切る、よく噛む、見守る、事前に水分をとる）。東京の数字。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.373
+  },
+  {
+   "index": 1,
+   "role": "example",
+   "narration": "東京消防庁では、5年で328人が救急搬送されました。",
+   "caption": "東京消防庁では、5年で328人が救急搬送されました。",
+   "key_message": "5年で328人",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "お餅の事故",
+    "rows": [
+     {
+      "label": "5年で328人",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [
+    "5年",
+    "328"
+   ],
+   "transition": "cut",
+   "source": "根拠: 東京消防庁（令和3〜7年の5年間で328人搬送、1月129人・12月44人、約9割以上が65歳以上。予防: 小さく切る、よく噛む、見守る、事前に水分をとる）。東京の数字。",
+   "caveat": "",
+   "start": 3.373,
+   "duration": 4.711
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "そのうち129人が1月で、9割以上が65歳以上です。",
+   "caption": "そのうち129人が1月で、9割以上が65歳以上です。",
+   "key_message": "129人が1月",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "お餅の事故",
+    "rows": [
+     {
+      "label": "129人が1月",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [
+    "129",
+    "1",
+    "9",
+    "65歳"
+   ],
+   "transition": "cut",
+   "source": "根拠: 東京消防庁（令和3〜7年の5年間で328人搬送、1月129人・12月44人、約9割以上が65歳以上。予防: 小さく切る、よく噛む、見守る、事前に水分をとる）。東京の数字。",
+   "caveat": "",
+   "start": 8.084,
+   "duration": 4.618
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "小さく切って、お茶でのどを湿らせてから食べます。",
+   "caption": "小さく切って、お茶でのどを湿らせてから食べます。",
+   "key_message": "小さく切る",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "お餅の事故",
+    "rows": [
+     {
+      "label": "小さく切る",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 東京消防庁（令和3〜7年の5年間で328人搬送、1月129人・12月44人、約9割以上が65歳以上。予防: 小さく切る、よく噛む、見守る、事前に水分をとる）。東京の数字。",
+   "caveat": "",
+   "start": 12.702,
+   "duration": 3.106
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、高齢の家族と食べるときは、様子を見守ること。",
+   "caption": "だから、高齢の家族と食べるときは、様子を見守ること。",
+   "key_message": "だから、高齢の家族と食べるときは、様子を見守ること",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 東京消防庁（令和3〜7年の5年間で328人搬送、1月129人・12月44人、約9割以上が65歳以上。予防: 小さく切る、よく噛む、見守る、事前に水分をとる）。東京の数字。",
+   "caveat": "",
+   "start": 15.808,
+   "duration": 3.978
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して家族にも。フォローで、毎日お金の話。",
+   "caption": "保存して家族にも。フォローで、毎日お金の話。",
+   "key_message": "保存して家族にも。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 東京消防庁（令和3〜7年の5年間で328人搬送、1月129人・12月44人、約9割以上が65歳以上。予防: 小さく切る、よく噛む、見守る、事前に水分をとる）。東京の数字。",
+   "caveat": "",
+   "start": 19.786,
+   "duration": 4.268
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
