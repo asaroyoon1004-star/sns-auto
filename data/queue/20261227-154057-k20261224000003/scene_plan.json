@@ -1,0 +1,142 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "年に1回の大きな出費は、12で割って毎月ためてください。",
+   "caption": "年に1回の大きな出費は、12で割って毎月ためてください。",
+   "key_message": "年に1回の大きな出費は、12で割って毎月ためてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "1",
+    "12"
+   ],
+   "transition": "cut",
+   "source": "一般的な家計管理の方法（特別費を月割りで積み立てる）。仮定: 年12万円÷12か月=1万円。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.98
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "車の税金や帰省など、年1回の出費が家計を崩します。",
+   "caption": "車の税金や帰省など、年1回の出費が家計を崩します。",
+   "key_message": "年1回の出費が家計を崩す",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "年1回の出費",
+    "rows": [
+     {
+      "label": "年1回の出費が家計を崩す",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [
+    "1"
+   ],
+   "transition": "cut",
+   "source": "一般的な家計管理の方法（特別費を月割りで積み立てる）。仮定: 年12万円÷12か月=1万円。",
+   "caveat": "",
+   "start": 3.98,
+   "duration": 4.057
+  },
+  {
+   "index": 2,
+   "role": "example",
+   "narration": "仮に年12万円なら、毎月1万円ずつです。",
+   "caption": "仮に年12万円なら、毎月1万円ずつです。",
+   "key_message": "年12万円なら毎月1万円",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "年1回の出費",
+    "rows": [
+     {
+      "label": "年12万円なら毎月1万円",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [
+    "12万円",
+    "1万円"
+   ],
+   "transition": "cut",
+   "source": "一般的な家計管理の方法（特別費を月割りで積み立てる）。仮定: 年12万円÷12か月=1万円。",
+   "caveat": "",
+   "start": 8.037,
+   "duration": 3.427
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "別の口座に毎月移せば、その月に慌てません。",
+   "caption": "別の口座に毎月移せば、その月に慌てません。",
+   "key_message": "別の口座に毎月移す",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "年1回の出費",
+    "rows": [
+     {
+      "label": "別の口座に毎月移す",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "一般的な家計管理の方法（特別費を月割りで積み立てる）。仮定: 年12万円÷12か月=1万円。",
+   "caveat": "",
+   "start": 11.464,
+   "duration": 3.342
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、年1回の出費は、12で割って先にためておくこと。",
+   "caption": "だから、年1回の出費は、12で割って先にためておくこと。",
+   "key_message": "だから、年1回の出費は、12で割って先にためておくこと",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "1",
+    "12"
+   ],
+   "transition": "cut",
+   "source": "一般的な家計管理の方法（特別費を月割りで積み立てる）。仮定: 年12万円÷12か月=1万円。",
+   "caveat": "",
+   "start": 14.806,
+   "duration": 4.274
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "今日書き出して保存。フォローで、毎日お金の話。",
+   "caption": "今日書き出して保存。フォローで、毎日お金の話。",
+   "key_message": "今日書き出して保存。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "一般的な家計管理の方法（特別費を月割りで積み立てる）。仮定: 年12万円÷12か月=1万円。",
+   "caveat": "",
+   "start": 19.08,
+   "duration": 4.262
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
