@@ -1,0 +1,133 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "都市ガスも、2017年から会社を選べます。",
+   "caption": "都市ガスも、2017年から会社を選べます。",
+   "key_message": "都市ガスも、2017年から会社を選べます",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "2017年"
+   ],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（2017年4月に都市ガスの小売全面自由化。導管・品質・保安は従来どおり）。事実: 選べる事業者は地域で異なる。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.257
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "電気と同じように、都市ガスも契約先を変えられます。",
+   "caption": "電気と同じように、都市ガスも契約先を変えられます。",
+   "key_message": "都市ガスも選べる",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ガスの切り替え",
+    "rows": [
+     {
+      "label": "都市ガスも選べる",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（2017年4月に都市ガスの小売全面自由化。導管・品質・保安は従来どおり）。事実: 選べる事業者は地域で異なる。",
+   "caveat": "",
+   "start": 3.257,
+   "duration": 3.484
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "ガス管やガスの品質は、今までと変わりません。",
+   "caption": "ガス管やガスの品質は、今までと変わりません。",
+   "key_message": "ガス管と品質は同じ",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ガスの切り替え",
+    "rows": [
+     {
+      "label": "ガス管と品質は同じ",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（2017年4月に都市ガスの小売全面自由化。導管・品質・保安は従来どおり）。事実: 選べる事業者は地域で異なる。",
+   "caveat": "",
+   "start": 6.741,
+   "duration": 3.142
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "選べる会社の数は、住んでいる地域によって違います。",
+   "caption": "選べる会社の数は、住んでいる地域によって違います。",
+   "key_message": "会社の数は地域で違う",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "ガスの切り替え",
+    "rows": [
+     {
+      "label": "会社の数は地域で違う",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（2017年4月に都市ガスの小売全面自由化。導管・品質・保安は従来どおり）。事実: 選べる事業者は地域で異なる。",
+   "caveat": "",
+   "start": 9.883,
+   "duration": 3.607
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、ガスも一度、今の料金とほかの会社を比べてください。",
+   "caption": "だから、ガスも一度、今の料金とほかの会社を比べてください。",
+   "key_message": "だから、ガスも一度、今の料金とほかの会社を比べてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（2017年4月に都市ガスの小売全面自由化。導管・品質・保安は従来どおり）。事実: 選べる事業者は地域で異なる。",
+   "caveat": "",
+   "start": 13.49,
+   "duration": 4.381
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して比べてみて。フォローで、毎日お金の話。",
+   "caption": "保存して比べてみて。フォローで、毎日お金の話。",
+   "key_message": "保存して比べてみて。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁（2017年4月に都市ガスの小売全面自由化。導管・品質・保安は従来どおり）。事実: 選べる事業者は地域で異なる。",
+   "caveat": "",
+   "start": 17.871,
+   "duration": 4.265
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
