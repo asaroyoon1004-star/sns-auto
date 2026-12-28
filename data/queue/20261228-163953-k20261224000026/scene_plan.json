@@ -1,0 +1,134 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "生食用と加熱用のカキ、違いは鮮度ではありません。",
+   "caption": "生食用と加熱用のカキ、違いは鮮度ではありません。",
+   "key_message": "生食用と加熱用のカキ、違いは鮮度ではありません",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 生食用かきは保健所が指定した海域で採取するなどの基準（食品衛生法の成分規格・加工基準）。加熱用は鮮度の区別ではない。厚生労働省Q&A（ノロウイルスのおそれがある食品は中心部85〜90℃で90秒以上加熱）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.642
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "違いは、とれた海が生で食べてよい海域かどうかです。",
+   "caption": "違いは、とれた海が生で食べてよい海域かどうかです。",
+   "key_message": "違いはとれた海",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "カキの表示",
+    "rows": [
+     {
+      "label": "違いはとれた海",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 生食用かきは保健所が指定した海域で採取するなどの基準（食品衛生法の成分規格・加工基準）。加熱用は鮮度の区別ではない。厚生労働省Q&A（ノロウイルスのおそれがある食品は中心部85〜90℃で90秒以上加熱）。",
+   "caveat": "",
+   "start": 3.642,
+   "duration": 3.496
+  },
+  {
+   "index": 2,
+   "role": "caveat",
+   "narration": "加熱用でも、生食用より古いわけではありません。",
+   "caption": "加熱用でも、生食用より古いわけではありません。",
+   "key_message": "加熱用も古くない",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "カキの表示",
+    "rows": [
+     {
+      "label": "加熱用も古くない",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 生食用かきは保健所が指定した海域で採取するなどの基準（食品衛生法の成分規格・加工基準）。加熱用は鮮度の区別ではない。厚生労働省Q&A（ノロウイルスのおそれがある食品は中心部85〜90℃で90秒以上加熱）。",
+   "caveat": "加熱用でも、生食用より古いわけではありません。",
+   "start": 7.138,
+   "duration": 3.267
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "加熱用は、中心まで85度で90秒以上加熱して食べます。",
+   "caption": "加熱用は、中心まで85度で90秒以上加熱して食べます。",
+   "key_message": "85度で90秒以上",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "カキの表示",
+    "rows": [
+     {
+      "label": "85度で90秒以上",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [
+    "85",
+    "90"
+   ],
+   "transition": "cut",
+   "source": "根拠: 生食用かきは保健所が指定した海域で採取するなどの基準（食品衛生法の成分規格・加工基準）。加熱用は鮮度の区別ではない。厚生労働省Q&A（ノロウイルスのおそれがある食品は中心部85〜90℃で90秒以上加熱）。",
+   "caveat": "",
+   "start": 10.405,
+   "duration": 4.432
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、加熱用のカキを、生や半生で食べないこと。",
+   "caption": "だから、加熱用のカキを、生や半生で食べないこと。",
+   "key_message": "だから、加熱用のカキを、生や半生で食べないこと",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 生食用かきは保健所が指定した海域で採取するなどの基準（食品衛生法の成分規格・加工基準）。加熱用は鮮度の区別ではない。厚生労働省Q&A（ノロウイルスのおそれがある食品は中心部85〜90℃で90秒以上加熱）。",
+   "caveat": "",
+   "start": 14.837,
+   "duration": 3.731
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して家族にも。フォローで、毎日お金の話。",
+   "caption": "保存して家族にも。フォローで、毎日お金の話。",
+   "key_message": "保存して家族にも。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 生食用かきは保健所が指定した海域で採取するなどの基準（食品衛生法の成分規格・加工基準）。加熱用は鮮度の区別ではない。厚生労働省Q&A（ノロウイルスのおそれがある食品は中心部85〜90℃で90秒以上加熱）。",
+   "caveat": "",
+   "start": 18.568,
+   "duration": 4.268
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
