@@ -1,0 +1,133 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "投資を始める前に、生活費の半年分は預金に残してください。",
+   "caption": "投資を始める前に、生活費の半年分は預金に残してください。",
+   "key_message": "投資を始める前に、生活費の半年分は預金に残してください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 金融庁の金融ガイド（当面使う予定のないお金で投資する）。3か月から半年分は一般的に言われる目安で、決まりではない。事実: 値下がり時に売ると損失が確定する。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 4.264
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "急な出費のたびに売ると、値下がりした時に損が出ます。",
+   "caption": "急な出費のたびに売ると、値下がりした時に損が出ます。",
+   "key_message": "急な出費で売ると損",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "投資の前の備え",
+    "rows": [
+     {
+      "label": "急な出費で売ると損",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 金融庁の金融ガイド（当面使う予定のないお金で投資する）。3か月から半年分は一般的に言われる目安で、決まりではない。事実: 値下がり時に売ると損失が確定する。",
+   "caveat": "",
+   "start": 4.264,
+   "duration": 3.513
+  },
+  {
+   "index": 2,
+   "role": "example",
+   "narration": "生活費の3か月から半年分を預金に置くのが、よくある目安です。",
+   "caption": "生活費の3か月から半年分を預金に置くのが、よくある目安です。",
+   "key_message": "3か月から半年分",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "投資の前の備え",
+    "rows": [
+     {
+      "label": "3か月から半年分",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [
+    "3か月"
+   ],
+   "transition": "cut",
+   "source": "根拠: 金融庁の金融ガイド（当面使う予定のないお金で投資する）。3か月から半年分は一般的に言われる目安で、決まりではない。事実: 値下がり時に売ると損失が確定する。",
+   "caveat": "",
+   "start": 7.777,
+   "duration": 4.517
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "投資に回すのは、その残りのお金だけにします。",
+   "caption": "投資に回すのは、その残りのお金だけにします。",
+   "key_message": "残りだけ投資へ",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "投資の前の備え",
+    "rows": [
+     {
+      "label": "残りだけ投資へ",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 金融庁の金融ガイド（当面使う予定のないお金で投資する）。3か月から半年分は一般的に言われる目安で、決まりではない。事実: 値下がり時に売ると損失が確定する。",
+   "caveat": "",
+   "start": 12.294,
+   "duration": 3.101
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、預金の備えができてから、投資を始めてください。",
+   "caption": "だから、預金の備えができてから、投資を始めてください。",
+   "key_message": "だから、預金の備えができてから、投資を始めてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 金融庁の金融ガイド（当面使う予定のないお金で投資する）。3か月から半年分は一般的に言われる目安で、決まりではない。事実: 値下がり時に売ると損失が確定する。",
+   "caveat": "",
+   "start": 15.395,
+   "duration": 3.97
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して見返してね。フォローで、毎日お金の話。",
+   "caption": "保存して見返してね。フォローで、毎日お金の話。",
+   "key_message": "保存して見返してね。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 金融庁の金融ガイド（当面使う予定のないお金で投資する）。3か月から半年分は一般的に言われる目安で、決まりではない。事実: 値下がり時に売ると損失が確定する。",
+   "caveat": "",
+   "start": 19.365,
+   "duration": 4.25
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
