@@ -1,0 +1,135 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "ドル払いの買い物、実は表示より高くなります。",
+   "caption": "ドル払いの買い物、実は表示より高くなります。",
+   "key_message": "ドル払いの買い物、実は表示より高くなります",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 各カード会社の規約（外貨建て利用は換算レートに海外事務手数料を加算、率はカード会社で異なる）。仮定: 1万円×2%=200円の例。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.2
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "外国のお金で払うと、カード会社の手数料が上乗せされます。",
+   "caption": "外国のお金で払うと、カード会社の手数料が上乗せされます。",
+   "key_message": "手数料が上乗せ",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "外貨払いの手数料",
+    "rows": [
+     {
+      "label": "手数料が上乗せ",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 各カード会社の規約（外貨建て利用は換算レートに海外事務手数料を加算、率はカード会社で異なる）。仮定: 1万円×2%=200円の例。",
+   "caveat": "",
+   "start": 3.2,
+   "duration": 4.068
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "手数料の率は、カードによって違います。",
+   "caption": "手数料の率は、カードによって違います。",
+   "key_message": "率はカードで違う",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "外貨払いの手数料",
+    "rows": [
+     {
+      "label": "率はカードで違う",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 各カード会社の規約（外貨建て利用は換算レートに海外事務手数料を加算、率はカード会社で異なる）。仮定: 1万円×2%=200円の例。",
+   "caveat": "",
+   "start": 7.268,
+   "duration": 2.809
+  },
+  {
+   "index": 3,
+   "role": "example",
+   "narration": "仮に1万円分で2パーセントなら、200円の上乗せです。",
+   "caption": "仮に1万円分で2パーセントなら、200円の上乗せです。",
+   "key_message": "2パーセントで200円",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "外貨払いの手数料",
+    "rows": [
+     {
+      "label": "2パーセントで200円",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [
+    "1万円",
+    "2パーセント",
+    "200円"
+   ],
+   "transition": "cut",
+   "source": "根拠: 各カード会社の規約（外貨建て利用は換算レートに海外事務手数料を加算、率はカード会社で異なる）。仮定: 1万円×2%=200円の例。",
+   "caveat": "",
+   "start": 10.077,
+   "duration": 3.792
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、海外の買い物は、手数料込みの金額で比べてください。",
+   "caption": "だから、海外の買い物は、手数料込みの金額で比べてください。",
+   "key_message": "だから、海外の買い物は、手数料込みの金額で比べてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 各カード会社の規約（外貨建て利用は換算レートに海外事務手数料を加算、率はカード会社で異なる）。仮定: 1万円×2%=200円の例。",
+   "caveat": "",
+   "start": 13.869,
+   "duration": 4.51
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して見返してね。フォローで、毎日お金の話。",
+   "caption": "保存して見返してね。フォローで、毎日お金の話。",
+   "key_message": "保存して見返してね。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 各カード会社の規約（外貨建て利用は換算レートに海外事務手数料を加算、率はカード会社で異なる）。仮定: 1万円×2%=200円の例。",
+   "caveat": "",
+   "start": 18.379,
+   "duration": 4.251
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
