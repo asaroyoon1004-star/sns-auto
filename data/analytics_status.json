@@ -1,34 +1,34 @@
 {
-  "checked_at": "2026-12-29T02:52:27+00:00",
+  "checked_at": "2026-12-30T01:16:46+00:00",
   "channel_id": "UCjAKijIU_DMJDAJ3i-WoZYw",
-  "videos_with_data": 188,
-  "ids": 198,
+  "videos_with_data": 191,
+  "ids": 200,
   "queries": [
     {
       "metric": "averageViewDuration",
       "http": 200,
-      "rows": 188
+      "rows": 191
     },
     {
       "metric": "engagedViews",
       "http": 200,
-      "rows": 188
+      "rows": 191
     }
   ],
   "channel_7d": {
     "http": 200,
     "days": 7,
-    "views": 9966,
-    "avg_view_sec": 19,
-    "avg_view_pct": 82.59,
-    "subs_gained": 4,
-    "minutes_watched": 1157
+    "views": 10678,
+    "avg_view_sec": 22,
+    "avg_view_pct": 89.46,
+    "subs_gained": 3,
+    "minutes_watched": 1440
   },
   "traffic_28d": {
-    "SHORTS": 39500,
-    "YT_SEARCH": 992,
-    "YT_OTHER_PAGE": 358,
-    "YT_CHANNEL": 107,
+    "SHORTS": 41322,
+    "YT_SEARCH": 1023,
+    "YT_OTHER_PAGE": 381,
+    "YT_CHANNEL": 108,
     "HASHTAGS": 5,
     "SUBSCRIBER": 3,
     "EXT_URL": 3,
@@ -107,73 +107,73 @@
     "windows": [
       {
         "window": "to_today",
-        "start": "2026-12-15",
-        "end": "2026-12-29",
+        "start": "2026-12-16",
+        "end": "2026-12-30",
         "http": 200,
         "rows": 12,
         "last_rows": [
           [
-            "2026-12-24",
-            1368,
-            139
-          ],
-          [
             "2026-12-25",
-            1435,
+            1429,
             119
           ],
           [
             "2026-12-26",
             2960,
             383
+          ],
+          [
+            "2026-12-27",
+            2606,
+            506
           ]
         ]
       },
       {
         "window": "to_2d_ago",
-        "start": "2026-12-15",
-        "end": "2026-12-27",
+        "start": "2026-12-16",
+        "end": "2026-12-28",
         "http": 200,
         "rows": 12,
         "last_rows": [
           [
-            "2026-12-24",
-            1368,
-            139
-          ],
-          [
             "2026-12-25",
-            1435,
+            1429,
             119
           ],
           [
             "2026-12-26",
             2960,
             383
+          ],
+          [
+            "2026-12-27",
+            2606,
+            506
           ]
         ]
       },
       {
         "window": "from_2026_01",
         "start": "2026-01-01",
-        "end": "2026-12-28",
+        "end": "2026-12-29",
         "http": 200,
-        "rows": 360,
+        "rows": 361,
         "last_rows": [
           [
-            "2026-12-24",
-            1368,
-            139
-          ],
-          [
             "2026-12-25",
-            1435,
+            1429,
             119
           ],
           [
             "2026-12-26",
             2960,
             383
+          ],
+          [
+            "2026-12-27",
+            2606,
+            506
           ]
         ]
       }
