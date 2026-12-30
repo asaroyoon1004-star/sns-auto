@@ -1,0 +1,138 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "大手3社から乗り換えるとき、番号を移す手数料は0円です。",
+   "caption": "大手3社から乗り換えるとき、番号を移す手数料は0円です。",
+   "key_message": "大手3社から乗り換えるとき、番号を移す手数料は0円です",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "3",
+    "0円"
+   ],
+   "transition": "cut",
+   "source": "根拠: 総務省（MNPで番号を引き継げる）、大手3社は2021年4月からMNP転出手数料を無料化。事実: 転入先の契約事務手数料は会社による。仮定: 月3千円差×12か月=3万6千円。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 4.071
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "今の電話番号は、乗り換えた先でもそのまま使えます。",
+   "caption": "今の電話番号は、乗り換えた先でもそのまま使えます。",
+   "key_message": "番号はそのまま",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "番号そのまま乗り換え",
+    "rows": [
+     {
+      "label": "番号はそのまま",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 総務省（MNPで番号を引き継げる）、大手3社は2021年4月からMNP転出手数料を無料化。事実: 転入先の契約事務手数料は会社による。仮定: 月3千円差×12か月=3万6千円。",
+   "caveat": "",
+   "start": 4.071,
+   "duration": 3.625
+  },
+  {
+   "index": 2,
+   "role": "caveat",
+   "narration": "ただし、新しい会社の事務手数料がかかる場合はあります。",
+   "caption": "ただし、新しい会社の事務手数料がかかる場合はあります。",
+   "key_message": "事務手数料は確認",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "番号そのまま乗り換え",
+    "rows": [
+     {
+      "label": "事務手数料は確認",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 総務省（MNPで番号を引き継げる）、大手3社は2021年4月からMNP転出手数料を無料化。事実: 転入先の契約事務手数料は会社による。仮定: 月3千円差×12か月=3万6千円。",
+   "caveat": "ただし、新しい会社の事務手数料がかかる場合はあります。",
+   "start": 7.696,
+   "duration": 3.856
+  },
+  {
+   "index": 3,
+   "role": "example",
+   "narration": "仮に月の差が3千円なら、1年で3万6千円です。",
+   "caption": "仮に月の差が3千円なら、1年で3万6千円です。",
+   "key_message": "月3千円差なら年3万6千円",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "番号そのまま乗り換え",
+    "rows": [
+     {
+      "label": "月3千円差なら年3万6千円",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [
+    "3千円",
+    "1年",
+    "3万6千円"
+   ],
+   "transition": "cut",
+   "source": "根拠: 総務省（MNPで番号を引き継げる）、大手3社は2021年4月からMNP転出手数料を無料化。事実: 転入先の契約事務手数料は会社による。仮定: 月3千円差×12か月=3万6千円。",
+   "caveat": "",
+   "start": 11.552,
+   "duration": 3.917
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、番号を理由に乗り換えをためらわなくて大丈夫です。",
+   "caption": "だから、番号を理由に乗り換えをためらわなくて大丈夫です。",
+   "key_message": "だから、番号を理由に乗り換えをためらわなくて大丈夫です",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 総務省（MNPで番号を引き継げる）、大手3社は2021年4月からMNP転出手数料を無料化。事実: 転入先の契約事務手数料は会社による。仮定: 月3千円差×12か月=3万6千円。",
+   "caveat": "",
+   "start": 15.469,
+   "duration": 3.778
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して比べてみて。フォローで、毎日お金の話。",
+   "caption": "保存して比べてみて。フォローで、毎日お金の話。",
+   "key_message": "保存して比べてみて。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 総務省（MNPで番号を引き継げる）、大手3社は2021年4月からMNP転出手数料を無料化。事実: 転入先の契約事務手数料は会社による。仮定: 月3千円差×12か月=3万6千円。",
+   "caveat": "",
+   "start": 19.247,
+   "duration": 4.265
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
