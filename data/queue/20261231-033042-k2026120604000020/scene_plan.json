@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "保険を見直すとき、先に今の保険を解約しないで。",
+   "caption": "保険を見直すとき、先に今の保険を解約しないで。",
+   "key_message": "保険を見直すとき、先に今の保険を解約しないで",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 生命保険文化センター・金融庁（乗り換え時は新契約の成立・保障開始を確認してから旧契約を解約。告知内容によっては加入できない場合がある）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.527
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "新しい保険は、健康状態によっては入れないことがあります。",
+   "caption": "新しい保険は、健康状態によっては入れないことがあります。",
+   "key_message": "健康状態で入れないことも",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "保険の乗り換え",
+    "rows": [
+     {
+      "label": "健康状態で入れないことも",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 生命保険文化センター・金融庁（乗り換え時は新契約の成立・保障開始を確認してから旧契約を解約。告知内容によっては加入できない場合がある）。",
+   "caveat": "",
+   "start": 3.527,
+   "duration": 4.026
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "先に解約すると、保障のない期間ができてしまいます。",
+   "caption": "先に解約すると、保障のない期間ができてしまいます。",
+   "key_message": "先に解約すると無保障",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "保険の乗り換え",
+    "rows": [
+     {
+      "label": "先に解約すると無保障",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 生命保険文化センター・金融庁（乗り換え時は新契約の成立・保障開始を確認してから旧契約を解約。告知内容によっては加入できない場合がある）。",
+   "caveat": "",
+   "start": 7.553,
+   "duration": 3.576
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "新しい保険の保障が始まったのを確かめてから解約します。",
+   "caption": "新しい保険の保障が始まったのを確かめてから解約します。",
+   "key_message": "保障開始を確かめて解約",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "保険の乗り換え",
+    "rows": [
+     {
+      "label": "保障開始を確かめて解約",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 生命保険文化センター・金融庁（乗り換え時は新契約の成立・保障開始を確認してから旧契約を解約。告知内容によっては加入できない場合がある）。",
+   "caveat": "",
+   "start": 11.129,
+   "duration": 3.65
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、乗り換えは新しい保険が先、解約はその後です。",
+   "caption": "だから、乗り換えは新しい保険が先、解約はその後です。",
+   "key_message": "だから、乗り換えは新しい保険が先、解約はその後です",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 生命保険文化センター・金融庁（乗り換え時は新契約の成立・保障開始を確認してから旧契約を解約。告知内容によっては加入できない場合がある）。",
+   "caveat": "",
+   "start": 14.779,
+   "duration": 4.139
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して見返してね。フォローで、毎日お金の話。",
+   "caption": "保存して見返してね。フォローで、毎日お金の話。",
+   "key_message": "保存して見返してね。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 生命保険文化センター・金融庁（乗り換え時は新契約の成立・保障開始を確認してから旧契約を解約。告知内容によっては加入できない場合がある）。",
+   "caveat": "",
+   "start": 18.918,
+   "duration": 4.251
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
