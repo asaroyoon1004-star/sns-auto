@@ -1,0 +1,131 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "生肉を切ったまな板、洗ってから熱湯をかけてください。",
+   "caption": "生肉を切ったまな板、洗ってから熱湯をかけてください。",
+   "key_message": "生肉を切ったまな板、洗ってから熱湯をかけてください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚労省 家庭でできる食中毒予防の6つのポイント（生の肉や魚を切った包丁やまな板は、洗ってから熱湯をかけたのち使う。肉用・魚用・野菜用と別々にそろえて使い分けるとさらに安全）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.541
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "生の肉には、食中毒の菌が付いていることがあります。",
+   "caption": "生の肉には、食中毒の菌が付いていることがあります。",
+   "key_message": "生肉には菌がいる",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "まな板の使い方",
+    "rows": [
+     {
+      "label": "生肉には菌がいる",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚労省 家庭でできる食中毒予防の6つのポイント（生の肉や魚を切った包丁やまな板は、洗ってから熱湯をかけたのち使う。肉用・魚用・野菜用と別々にそろえて使い分けるとさらに安全）。",
+   "caveat": "",
+   "start": 3.541,
+   "duration": 3.606
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "そのまま野菜を切ると、菌がサラダに移ります。",
+   "caption": "そのまま野菜を切ると、菌がサラダに移ります。",
+   "key_message": "野菜に菌が移る",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "まな板の使い方",
+    "rows": [
+     {
+      "label": "野菜に菌が移る",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚労省 家庭でできる食中毒予防の6つのポイント（生の肉や魚を切った包丁やまな板は、洗ってから熱湯をかけたのち使う。肉用・魚用・野菜用と別々にそろえて使い分けるとさらに安全）。",
+   "caveat": "",
+   "start": 7.147,
+   "duration": 3.118
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "洗ってから熱湯をかけるのが、厚生労働省の目安です。",
+   "caption": "洗ってから熱湯をかけるのが、厚生労働省の目安です。",
+   "key_message": "洗って熱湯をかける",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "まな板の使い方",
+    "rows": [
+     {
+      "label": "洗って熱湯をかける",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚労省 家庭でできる食中毒予防の6つのポイント（生の肉や魚を切った包丁やまな板は、洗ってから熱湯をかけたのち使う。肉用・魚用・野菜用と別々にそろえて使い分けるとさらに安全）。",
+   "caveat": "",
+   "start": 10.265,
+   "duration": 3.738
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、肉用と野菜用のまな板を分けておくこと。",
+   "caption": "だから、肉用と野菜用のまな板を分けておくこと。",
+   "key_message": "だから、肉用と野菜用のまな板を分けておくこと",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚労省 家庭でできる食中毒予防の6つのポイント（生の肉や魚を切った包丁やまな板は、洗ってから熱湯をかけたのち使う。肉用・魚用・野菜用と別々にそろえて使い分けるとさらに安全）。",
+   "caveat": "",
+   "start": 14.003,
+   "duration": 3.317
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して家族にも。フォローで、毎日お金の話。",
+   "caption": "保存して家族にも。フォローで、毎日お金の話。",
+   "key_message": "保存して家族にも。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚労省 家庭でできる食中毒予防の6つのポイント（生の肉や魚を切った包丁やまな板は、洗ってから熱湯をかけたのち使う。肉用・魚用・野菜用と別々にそろえて使い分けるとさらに安全）。",
+   "caveat": "",
+   "start": 17.32,
+   "duration": 4.269
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
