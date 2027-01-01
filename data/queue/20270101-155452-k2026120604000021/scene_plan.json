@@ -1,0 +1,133 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "電力会社を変える前に、今の解約金を確認してください。",
+   "caption": "電力会社を変える前に、今の解約金を確認してください。",
+   "key_message": "電力会社を変える前に、今の解約金を確認してください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁・電力・ガス取引監視等委員会（一部の小売電気事業者のプランに解約金・契約期間がある）。金額は会社とプランで異なるので出していない。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 4.03
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "電力会社の中には、解約金がかかるプランがあります。",
+   "caption": "電力会社の中には、解約金がかかるプランがあります。",
+   "key_message": "解約金があるプランも",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "乗り換えの前に",
+    "rows": [
+     {
+      "label": "解約金があるプランも",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁・電力・ガス取引監視等委員会（一部の小売電気事業者のプランに解約金・契約期間がある）。金額は会社とプランで異なるので出していない。",
+   "caveat": "",
+   "start": 4.03,
+   "duration": 3.674
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "契約して1年以内にやめると、解約金がかかる例もあります。",
+   "caption": "契約して1年以内にやめると、解約金がかかる例もあります。",
+   "key_message": "1年以内は注意",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "乗り換えの前に",
+    "rows": [
+     {
+      "label": "1年以内は注意",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [
+    "1年"
+   ],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁・電力・ガス取引監視等委員会（一部の小売電気事業者のプランに解約金・契約期間がある）。金額は会社とプランで異なるので出していない。",
+   "caveat": "",
+   "start": 7.704,
+   "duration": 4.096
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "契約の画面や約款で、解約金と契約の期間を確かめます。",
+   "caption": "契約の画面や約款で、解約金と契約の期間を確かめます。",
+   "key_message": "約款で期間を確認",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "乗り換えの前に",
+    "rows": [
+     {
+      "label": "約款で期間を確認",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁・電力・ガス取引監視等委員会（一部の小売電気事業者のプランに解約金・契約期間がある）。金額は会社とプランで異なるので出していない。",
+   "caveat": "",
+   "start": 11.8,
+   "duration": 4.269
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、乗り換えの前に、今の契約の条件だけは見てください。",
+   "caption": "だから、乗り換えの前に、今の契約の条件だけは見てください。",
+   "key_message": "だから、乗り換えの前に、今の契約の条件だけは見てください",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁・電力・ガス取引監視等委員会（一部の小売電気事業者のプランに解約金・契約期間がある）。金額は会社とプランで異なるので出していない。",
+   "caveat": "",
+   "start": 16.069,
+   "duration": 4.329
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して確認を。フォローで、毎日お金の話。",
+   "caption": "保存して確認を。フォローで、毎日お金の話。",
+   "key_message": "保存して確認を。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 資源エネルギー庁・電力・ガス取引監視等委員会（一部の小売電気事業者のプランに解約金・契約期間がある）。金額は会社とプランで異なるので出していない。",
+   "caveat": "",
+   "start": 20.398,
+   "duration": 4.252
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
