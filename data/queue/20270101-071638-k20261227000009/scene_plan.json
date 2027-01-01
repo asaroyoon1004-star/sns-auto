@@ -1,0 +1,137 @@
+{
+ "design": "sb",
+ "scenes": [
+  {
+   "index": 0,
+   "role": "hook",
+   "narration": "1歳未満の赤ちゃんに、はちみつを与えないで。",
+   "caption": "1歳未満の赤ちゃんに、はちみつを与えないで。",
+   "key_message": "1歳未満の赤ちゃんに、はちみつを与えないで",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "1歳"
+   ],
+   "transition": "cut",
+   "source": "根拠: 厚労省（1歳未満の赤ちゃんにハチミツやハチミツ入りの飲料・お菓子などを与えない。ボツリヌス菌は熱に強く通常の加熱や調理では死なない。1歳以上にはリスクの高い食品ではない）。",
+   "caveat": "",
+   "start": 0.0,
+   "duration": 3.011
+  },
+  {
+   "index": 1,
+   "role": "explanation",
+   "narration": "はちみつには、ボツリヌス菌が入っていることがあります。",
+   "caption": "はちみつには、ボツリヌス菌が入っていることがあります。",
+   "key_message": "ボツリヌス菌がいることも",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "はちみつと赤ちゃん",
+    "rows": [
+     {
+      "label": "ボツリヌス菌がいることも",
+      "text": "",
+      "value": 0,
+      "line": 1
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚労省（1歳未満の赤ちゃんにハチミツやハチミツ入りの飲料・お菓子などを与えない。ボツリヌス菌は熱に強く通常の加熱や調理では死なない。1歳以上にはリスクの高い食品ではない）。",
+   "caveat": "",
+   "start": 3.011,
+   "duration": 3.315
+  },
+  {
+   "index": 2,
+   "role": "explanation",
+   "narration": "1歳未満が食べると、乳児ボツリヌス症になるおそれがあります。",
+   "caption": "1歳未満が食べると、乳児ボツリヌス症になるおそれがあります。",
+   "key_message": "1歳未満は発症のおそれ",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "はちみつと赤ちゃん",
+    "rows": [
+     {
+      "label": "1歳未満は発症のおそれ",
+      "text": "",
+      "value": 0,
+      "line": 2
+     }
+    ]
+   },
+   "emphasis": [
+    "1歳"
+   ],
+   "transition": "cut",
+   "source": "根拠: 厚労省（1歳未満の赤ちゃんにハチミツやハチミツ入りの飲料・お菓子などを与えない。ボツリヌス菌は熱に強く通常の加熱や調理では死なない。1歳以上にはリスクの高い食品ではない）。",
+   "caveat": "",
+   "start": 6.326,
+   "duration": 3.939
+  },
+  {
+   "index": 3,
+   "role": "explanation",
+   "narration": "この菌は熱に強く、ふつうの加熱では死にません。",
+   "caption": "この菌は熱に強く、ふつうの加熱では死にません。",
+   "key_message": "加熱しても死なない",
+   "visual_type": "steps",
+   "visual_data": {
+    "title": "はちみつと赤ちゃん",
+    "rows": [
+     {
+      "label": "加熱しても死なない",
+      "text": "",
+      "value": 0,
+      "line": 3
+     }
+    ]
+   },
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚労省（1歳未満の赤ちゃんにハチミツやハチミツ入りの飲料・お菓子などを与えない。ボツリヌス菌は熱に強く通常の加熱や調理では死なない。1歳以上にはリスクの高い食品ではない）。",
+   "caveat": "",
+   "start": 10.265,
+   "duration": 3.298
+  },
+  {
+   "index": 4,
+   "role": "explanation",
+   "narration": "だから、はちみつ入りの飲み物やお菓子も、1歳まではあげないこと。",
+   "caption": "だから、はちみつ入りの飲み物やお菓子も、1歳まではあげないこと。",
+   "key_message": "だから、はちみつ入りの飲み物やお菓子も、1歳まではあげないこと",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [
+    "1歳"
+   ],
+   "transition": "cut",
+   "source": "根拠: 厚労省（1歳未満の赤ちゃんにハチミツやハチミツ入りの飲料・お菓子などを与えない。ボツリヌス菌は熱に強く通常の加熱や調理では死なない。1歳以上にはリスクの高い食品ではない）。",
+   "caveat": "",
+   "start": 13.563,
+   "duration": 4.318
+  },
+  {
+   "index": 5,
+   "role": "cta",
+   "narration": "保存して家族にも。フォローで、毎日お金の話。",
+   "caption": "保存して家族にも。フォローで、毎日お金の話。",
+   "key_message": "保存して家族にも。フォローで、毎日お金の話",
+   "visual_type": "text",
+   "visual_data": {},
+   "emphasis": [],
+   "transition": "cut",
+   "source": "根拠: 厚労省（1歳未満の赤ちゃんにハチミツやハチミツ入りの飲料・お菓子などを与えない。ボツリヌス菌は熱に強く通常の加熱や調理では死なない。1歳以上にはリスクの高い食品ではない）。",
+   "caveat": "",
+   "start": 17.881,
+   "duration": 4.268
+  }
+ ],
+ "qa": {
+  "frames": [],
+  "scenes": [],
+  "video": [],
+  "consistency": []
+ }
+}
