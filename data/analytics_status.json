@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-31T00:57:53+00:00",
+  "checked_at": "2027-01-01T01:19:47+00:00",
   "channel_id": "UCjAKijIU_DMJDAJ3i-WoZYw",
-  "videos_with_data": 193,
-  "ids": 202,
+  "videos_with_data": 194,
+  "ids": 205,
   "queries": [
     {
       "metric": "averageViewDuration",
       "http": 200,
-      "rows": 193
+      "rows": 194
     },
     {
       "metric": "averageViewDuration",
@@ -17,7 +17,7 @@
     {
       "metric": "engagedViews",
       "http": 200,
-      "rows": 193
+      "rows": 194
     },
     {
       "metric": "engagedViews",
@@ -28,18 +28,18 @@
   "channel_7d": {
     "http": 200,
     "days": 7,
-    "views": 9794,
-    "avg_view_sec": 27,
-    "avg_view_pct": 111.13,
-    "subs_gained": 3,
-    "minutes_watched": 1605
+    "views": 8864,
+    "avg_view_sec": 30,
+    "avg_view_pct": 119.36,
+    "subs_gained": 4,
+    "minutes_watched": 1557
   },
   "traffic_28d": {
-    "SHORTS": 42642,
-    "YT_SEARCH": 1047,
-    "YT_OTHER_PAGE": 388,
-    "YT_CHANNEL": 108,
-    "HASHTAGS": 5,
+    "SHORTS": 41280,
+    "YT_SEARCH": 1037,
+    "YT_OTHER_PAGE": 383,
+    "YT_CHANNEL": 109,
+    "HASHTAGS": 7,
     "SUBSCRIBER": 3,
     "EXT_URL": 3,
     "SOUND_PAGE": 2,
@@ -117,73 +117,73 @@
     "windows": [
       {
         "window": "to_today",
-        "start": "2026-12-17",
-        "end": "2026-12-31",
+        "start": "2026-12-18",
+        "end": "2027-01-01",
         "http": 200,
         "rows": 12,
         "last_rows": [
           [
-            "2026-12-26",
-            2945,
-            382
-          ],
-          [
             "2026-12-27",
-            2606,
-            506
+            2592,
+            505
           ],
           [
             "2026-12-28",
             1446,
             457
+          ],
+          [
+            "2026-12-29",
+            452,
+            92
           ]
         ]
       },
       {
         "window": "to_2d_ago",
-        "start": "2026-12-17",
-        "end": "2026-12-29",
+        "start": "2026-12-18",
+        "end": "2026-12-30",
         "http": 200,
         "rows": 12,
         "last_rows": [
           [
-            "2026-12-26",
-            2945,
-            382
-          ],
-          [
             "2026-12-27",
-            2606,
-            506
+            2592,
+            505
           ],
           [
             "2026-12-28",
             1446,
             457
+          ],
+          [
+            "2026-12-29",
+            452,
+            92
           ]
         ]
       },
       {
         "window": "from_2026_01",
         "start": "2026-01-01",
-        "end": "2026-12-30",
+        "end": "2026-12-31",
         "http": 200,
-        "rows": 362,
+        "rows": 363,
         "last_rows": [
           [
-            "2026-12-26",
-            2945,
-            382
-          ],
-          [
             "2026-12-27",
-            2606,
-            506
+            2592,
+            505
           ],
           [
             "2026-12-28",
             1446,
             457
+          ],
+          [
+            "2026-12-29",
+            452,
+            92
           ]
         ]
       }
