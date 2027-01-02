@@ -18,10 +18,7 @@ def _edge(text, out_wav, voice, rate):
     async def run():
         await edge_tts.Communicate(text, voice, rate=rate, proxy=proxy).save(mp3)
 
-    try:
-        asyncio.run(run())
-    finally:
-        pass
+    asyncio.run(run())
     if not os.path.exists(mp3) or os.path.getsize(mp3) == 0:
         raise RuntimeError("edge-tts produced no audio")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ar", "48000", "-ac", "1", out_wav], check=True)

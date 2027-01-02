@@ -23,20 +23,24 @@ def make(cfg, count, seed_only=False, seed_id=None):
     made = []
     top_hooks = read_json(DATA / "top_hooks.json", [])
     for _ in range(count):
-        arm = assign_variant(cfg)
-        s = seed_by_id(seed_id) if seed_id else next_script(cfg, top_hooks=top_hooks, seed_only=seed_only,
-                                                             hook_type=HOOK_ARMS.get(arm))
-        s["variant"] = arm if s.get("hook_type") else ""
-        s["product"] = products.match(cfg, s)  # own article on the same topic, pointed to in the outro
-        cfg["video"]["design"] = assign_design(cfg)  # may differ per video when video.design_arms is set
-        stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
-        d = QUEUE / f"{stamp}-{s['id']}"
-        d.mkdir(parents=True, exist_ok=True)
-        write_json(d / "script.json", s)
-        video, secs, engines = render(cfg, s, d)
-        write_json(d / "meta.json", {"status": "rendered", "duration": round(secs, 2), "tts": engines,
-                                     "created_at": stamp, "uploads": [], "design": cfg["video"].get("design", "v2")})
-        made.append(d)
+        # one failed render must not stop the rest of the run, or the publish step after it
+        try:
+            arm = assign_variant(cfg)
+            s = seed_by_id(seed_id) if seed_id else next_script(cfg, top_hooks=top_hooks, seed_only=seed_only,
+                                                                 hook_type=HOOK_ARMS.get(arm))
+            s["variant"] = arm if s.get("hook_type") else ""
+            s["product"] = products.match(cfg, s)  # own article on the same topic, pointed to in the outro
+            cfg["video"]["design"] = assign_design(cfg)  # may differ per video when video.design_arms is set
+            stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
+            d = QUEUE / f"{stamp}-{s['id']}"
+            d.mkdir(parents=True, exist_ok=True)
+            write_json(d / "script.json", s)
+            video, secs, engines = render(cfg, s, d)
+            write_json(d / "meta.json", {"status": "rendered", "duration": round(secs, 2), "tts": engines,
+                                         "created_at": stamp, "uploads": [], "design": cfg["video"].get("design", "v2")})
+            made.append(d)
+        except Exception as e:
+            log(f"render failed, skipping this video: {e!r}")
     return made
 
 
@@ -75,6 +79,8 @@ def publish(cfg):
     n = 0
     failures = []  # upload errors from this run only, so the workflow can show a failed run instead of a green one
     for d in sorted(QUEUE.iterdir()):
+        if not d.is_dir():
+            continue  # stray file in the queue
         meta = read_json(d / "meta.json", None)
         if not meta or meta["status"] in ("posted", "missing_video"):
             continue

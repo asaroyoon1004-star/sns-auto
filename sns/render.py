@@ -28,6 +28,7 @@ ACCENT = (255, 214, 10)
 WHITE = (255, 255, 255)
 
 
+@lru_cache(maxsize=16)
 def _font(size):
     for p in FONT_CANDIDATES:
         if Path(p).exists():
