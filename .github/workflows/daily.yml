@@ -61,4 +61,9 @@ jobs:
           git config user.email "sns-bot@users.noreply.github.com"
           git add data config.json
           git diff --cached --quiet || git commit -m "auto: new short $(date -u +%F-%H%M)"
-          for i in 1 2 3 4; do git pull -q --rebase -X theirs origin main && git push && break; sleep $((i*3)); done
+          # no -X strategy: a real conflict must fail loudly instead of silently dropping one side
+          for i in 1 2 3 4; do
+            if git pull -q --rebase origin main && git push; then break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i*3))
+          done

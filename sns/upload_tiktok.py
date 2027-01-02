@@ -43,7 +43,9 @@ def access_token():
         raise RuntimeError(f"TikTok token refresh failed: {j}")
     # TikTok rotates refresh tokens; surface the new one so the workflow can store it.
     if j.get("refresh_token") and j["refresh_token"] != os.environ["TIKTOK_REFRESH_TOKEN"]:
-        print("::notice::TikTok issued a new refresh token; update the TIKTOK_REFRESH_TOKEN secret")
+        # The new token is not stored automatically (that needs a PAT with secrets access).
+        # Make it loud so the secret gets replaced before the old token stops working.
+        print("::warning::TikTok rotated the refresh token. Update the TIKTOK_REFRESH_TOKEN secret now.")
     return j["access_token"]
 
 
